@@ -1,0 +1,40 @@
+# 🚀 JamStack + 🧑‍🚀 React + 🧑‍💻 Workshop
+
+Welcome to **BattleStax**, a [JAMStack](https://jamstack.org/) game that uses [Netlify](https://www.netlify.com/jamstack/), [DataStax Astra](https://dtsx.io/workshop), and [GitHub](https://github.com/) to demonstrate how to build and deploy an application using modern, scalable architectures. 
+
+In this 3 hour workshop you will create your own **BattleStax** game using [React](https://reactjs.org/) and [Redux](https://redux.js.org/) implemented with a CI/CD pipeline, global CDN network, and [Apache Cassandra](https://cassandra.apache.org/) all using **FREE** tech.
+
+![log](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/battlestax.png?raw=true)
+
+It doesn't matter if you join our workshop live or you prefer to do at your own pace, we have you covered. In this repository, you'll find everything you need for this workshop.
+
+## 🗓️ Table of Contents
+
+*All the tutorials and readme files are on the **master**. The **bootstraping** step is mandatory for you do the exercises. Then, checkout the branch you need to jump to any step. Get a look at all branches [here](https://github.com/DataStax-Academy/battlestax/branches)*
+
+- **Bootstraping**
+  - 📚 [What is the JAMStack]
+  - ⚒️ [Setup and deploy your first app]
+- **Step 1 - Serverless**
+  - 📚 [What can Netlify do for you]
+  - ⚒️ [Expose your "hello world" API]
+- **Step 2 - Implement a Serverless Data API**
+  - 📚 [What are DataStax Astra and Stargate]
+  - ⚒️ [Implement a CRUD Api in Astra]
+- **Step 3 - Client and State Management with Redux**
+  - 📚 [What are Redux and React]  
+  - ⚒️ [Create client state with Redux]
+- **Step 4 - React stuff** 
+  - ⚒️ [Bind Redux to the User Interface]
+- **What's NEXT ?** *(not the framework* 😈)
+  - 📚 [Extra Resources and certifications]   
+  - 💚 [Share the love]
+
+*click the button to start !*
+
+<p align="center">
+<a href="../../battlestax/wiki/CONCEPT1-_What-is-the-JAM-Stack">
+ <img src="https://dabuttonfactory.com/button.png?t=Move+to+JAMStack&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+</a>
+</p>
+
