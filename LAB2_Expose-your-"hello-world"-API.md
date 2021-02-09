@@ -312,7 +312,7 @@ Before moving on, take a moment to let this sink in. You just deployed an app wi
 ### [🔝](#%EF%B8%8F-table-of-contents)
 
 <p align="center">
-<a href="../../battlestax/wiki/LAB1_Setup-and-deploy-your-first-app">
- <img src="https://dabuttonfactory.com/button.png?t=LAB1+-+Setup+and+Deploy&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+<a href="../../battlestax/wiki/CONCEPT3_What-are-DataStax-Astra-and-Stargate">
+ <img src="https://dabuttonfactory.com/button.png?t=Move+to+Astra+and+Stargate&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
