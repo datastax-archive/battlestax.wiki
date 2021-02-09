@@ -91,4 +91,10 @@ It should only take a moment for **GitHub** to generate a new repository in your
 
 At this point, by creating a new site from **GitHub** in **Netlify** anytime you commit to master your site will automatically be deployed with a **CI/CD** pipeline. No servers needed. This is seriously powerful stuff and really gets at the core of what we're all good at, coding. 
 
-As we move on we'll dive deeper into what this all means and how it's hooked up. 
+As we move on we'll dive deeper into what this all means and how it's hooked up.
+
+<p align="center">
+<a href="../../battlestax/wiki/LAB1_Setup-and-deploy-your-first-app">
+ <img src="https://dabuttonfactory.com/button.png?t=LAB1+-+Setup+and+Deploy&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+</a>
+</p>
