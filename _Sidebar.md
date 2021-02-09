@@ -1,4 +1,4 @@
-**🏠 [Home](https://github.com/SonicDMG/battlestax/wiki)**
+**🏠 [Home](https://github.com/DataStax-Examples/battlestax/wiki/)**
 
 **🏁 [I - What is the JamStack?](CONCEPT1-_What-is-the-JAM-Stack)**
 1. [Introduction to the JAMStack](CONCEPT1-_What-is-the-JAM-Stack#1-introduction-to-the-jamstack)
