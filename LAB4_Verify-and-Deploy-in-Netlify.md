@@ -52,3 +52,9 @@ Alrighty, let's sum all this up. If you got to this point you have now deployed 
 You did this completely from front-end, fullstack knowledge. Awe...some!
 
 Now go take this knowledge and go create the next disruptive application.
+
+<p align="center">
+<a href="../../battlestax/wiki/LAB1_Setup-and-deploy-your-first-app">
+ <img src="https://dabuttonfactory.com/button.png?t=LAB1+-+Setup+and+Deploy&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+</a>
+</p>
