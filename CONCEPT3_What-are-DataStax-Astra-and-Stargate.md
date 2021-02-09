@@ -60,7 +60,7 @@ Stargate is a framework used to customize all aspects of data access. It is depl
 **Click** below to move to the next section.
 
 <p align="center">
-<a href="../../battlestax/wiki/LAB1_Setup-and-deploy-your-first-app">
- <img src="https://dabuttonfactory.com/button.png?t=LAB1+-+Setup+and+Deploy&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+<a href="../../battlestax/wiki/LAB3_Implement-a-CRUD-Api-in-Astra">
+ <img src="https://dabuttonfactory.com/button.png?t=LAB3+-+Implement+CRUD+in+Astra&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
