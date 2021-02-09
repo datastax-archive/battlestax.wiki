@@ -58,3 +58,9 @@ Stargate is a framework used to customize all aspects of data access. It is depl
 - 📄 [Document API Skills Page](https://www.datastax.com/dev/document) on datastax.com/dev
 
 **Click** below to move to the next section.
+
+<p align="center">
+<a href="../../battlestax/wiki/LAB1_Setup-and-deploy-your-first-app">
+ <img src="https://dabuttonfactory.com/button.png?t=LAB1+-+Setup+and+Deploy&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+</a>
+</p>
