@@ -163,12 +163,6 @@ First, we need to declare `gameId` and `gamePayload` variables. We know each gam
 
 📘 **Code to copy**
 
-```javascript
-// let's return a 400 if we don't recieve a valid game id
-let gameId;
-let gamePayload;
-```
-
 From Netlify, you get your `gameId` parameter from the path of the incoming REST call, and parse our event body that is associated with it as the `gamePayload`.
 By default, Netlify puts your function at the path `/.netlify/function/insertGame`.
 
@@ -186,17 +180,14 @@ Let's not forget about error handling. If we cannot parse the game id or body fr
 📘 **Code to copy**
 
 ```javascript
-...
-} catch (e) {
-  // let's return a 400 if we can't parse the game id or body
-  return {
-    statusCode: 400,
-    body: JSON.stringify({ message: "must provide a valid game ID" }),
-  };
-}
+// let's return a 400 if we can't parse the game id or body
+return {
+  statusCode: 400,
+  body: JSON.stringify({ message: "must provide a valid game ID" }),
+};
 ```
 
-All this should statisfy our second test ( we need to get valid game id)
+All this should satisfy our second test ( we need to get valid game id)
 
 ### [🔝](#)
 
@@ -222,6 +213,8 @@ const gamesCollection = astraClient
   .namespace(process.env.ASTRA_DB_KEYSPACE)
   .collection(process.env.GAMES_COLLECTION);
 ```
+_These variables should look really familiar. They are the same exact environment variables we just set in both GitHub secrets and Netlify environment variables. THESE are what make the connection between our data layer, our CI/CD pipeline, and our production deployment._
+
 ### [🔝](#)
 
 ## 5. Hook it all together
@@ -248,7 +241,6 @@ Finally, we are going to try to take all our configuration infomation stored in 
       body: JSON.stringify(e),
     };
   }
-};
 ```
 
 For a **FULL** code solution to this section **`right-click`** the image below and choose **`Open Link in New Tab`**.
