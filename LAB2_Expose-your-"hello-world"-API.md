@@ -23,7 +23,7 @@ The REST API is `stateless`, and therefore helps functions scale horizontally. H
 
 To code during the workshop you can either use **your laptop** or the **Cloud-based IDE** [Gitpod](gitpod.io) with everything installed.
 
-Choose **ONE** of the following (GitPod or Local):
+### Choose **ONE** of the following (GitPod or Local):
 
 ---
 
@@ -124,8 +124,6 @@ exports.handler = async (event, context) => {
 };
 ```
 
-*Feel free to change "world" to something creative. We'll use this later in our unit test and to check our production endpoint.*
-
 ### ✅ Step 2b: Test the REST API with a browser
 Now that our code is ready it's time to run the application and access our "helloWorld" endpoint.
 
@@ -136,7 +134,7 @@ npm run dev
 
 This will launch the UI and run the `helloWorld` function in the background.
 
-Choose **ONE** of the following (GitPod or Local):
+### Choose **ONE** of the following (GitPod or Local):
 
 ---
 
@@ -150,27 +148,19 @@ Choose **ONE** of the following (GitPod or Local):
 > 
 > ![gitpod new terminal](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-new-terminal.png)
 > 
-> Using your new terminal, **execute the following command** to get your helloWorld endpoint **then copy and paste the endpoint URL into your browser**.
+> Using your new terminal, **execute the following command** to generate your GitPod endpoint and preview the helloWorld serverless function in GitPod's preview window.
 >
 > #### 📘 Command to execute
 > ```shell
-> echo "$(gp url 8888)/.netlify/functions/helloWorld"
+> gp preview "$(gp url 8888)/.netlify/functions/helloWorld"
 > ```
-> * This will give you the GitPod endpoint for access to your "helloWorld" function. Note your value **WILL** be different than the one shown here as endpoint URLs are dynamically generated.
->
-> #### 📘 Copy and paste the result into your browser
-> 
-> ![gitpod helloWorld endpoint](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-new-terminal-helloWorld-endpoint.png)
 > 
 > #### 📗 Expected output
 > `{"hello":"world"}`
 >
 > This is our **serverless** function giving us back the "Hello World" example.
 >
-> #### Note: If you have any trouble generating the endpoint URL follow the instructions listed here. Otherwise move on to the next step (2c).
-> * See the end point at: `https://8888-<your_uid>.<your_region>.gitpod.io/.netlify/functions/helloWorld`
-> 
-> *_Notice the port, GitPod generated ID, and the GitPod region in the URL below at each arrow. This should automatically be generated for you when you run `npm run dev`. Just paste `/.netlify/functions/helloWorld` on to the end in order to get to the correct endpoint if for some reason the above command is not working for you._*
+> *_Notice the port, GitPod generated ID, and the GitPod region in the URL below at each arrow. This should automatically be generated for you when you run `npm run dev`. Just add `/.netlify/functions/helloWorld` on to the end in order to get to the correct endpoint. We've already done this for you above, but it's good to understand where the endpoint URL is coming from._*
 > 
 > #### 📗 Expected output
 > ![test functions output](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-helloWorld-output.png)
@@ -200,10 +190,9 @@ Choose **ONE** of the following (GitPod or Local):
 ---
 
 ### ✅ Step 2c: Run the existing unit tests
-✔️ Have a look at the `/test/helloWorld.test.js` file, this does not do much at this point. This basically tests the `helloWorld` function to ensure that we get "world" in our response, and hence we would know that the function is working correctly.
+✔️ Have a look at the `/test/helloWorld.test.js` file. This tests the `helloWorld` function to ensure that we get "world" in our response, and hence we would know that the function is working correctly.
 
-✔️ The way we are going to approach writing our tests is by asking the question "What does our endpoint need to do?". We want our function to 
-create a new game on Astra (provision a new game) --  and we provide the API with a random game code so this can work.
+### There is no need to copy this code, it is already implemented for you
 
 ```javascript
 const helloWorld = require("../functions/helloWorld");
@@ -215,14 +204,16 @@ it("should return a JSON response", async () => {
 });
 ```
 
-*Note that the above test must match the expected output of your actual function. If you used something other than "world" you will need to change it here or your test will fail.*
-
 Run the test to try it out:
 
 #### 📘 Command to execute
 ```shell
 $(npm bin)/jest test/helloWorld.test.js --coverage --setupFiles dotenv/config --testEnvironment node
 ```
+
+#### 📗 Expected output
+![test functions output](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-hello-world.png)
+
 ### [🔝](#%EF%B8%8F-table-of-contents)
 
 ## 3. Merge back to master
