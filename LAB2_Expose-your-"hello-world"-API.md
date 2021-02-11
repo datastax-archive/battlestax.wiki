@@ -84,8 +84,21 @@ To code during the workshop you can either use **your laptop** or the **Cloud-ba
 </details>
 
 ---
+### ✅ Step 1b: Check your git remote
+First things, first. Let's ensure you are working out of the correct repository using `git remote -v`. 
 
-### ✅ Step 1b: Configure default remote
+#### 📘 Command to execute
+```shell
+git remote -v
+```
+
+Running this command will display the GitHub repository you are working out of. 
+
+### It SHOULD NOT be using **`DataStax-Examples`**. 
+
+If it is, please kill the GitPod instance you are working out of and start GitPod from the repository you created earlier using the DataStax-Examples template. This will ensure you are on a happy path to pushing your changes to your production site.
+
+### ✅ Step 1c: Configure default remote
 We just need to configure the default remote once. Run the below command to set your configuration.
 
 #### 📘 Command to execute
@@ -93,7 +106,7 @@ We just need to configure the default remote once. Run the below command to set 
 git config checkout.defaultRemote origin
 ```
 
-### ✅ Step 1c: Create a local branch for code changes
+### ✅ Step 1d: Create a local branch for code changes
 Create a local branch named `myBranch`
 
 *We'll create a feature branch to record changes locally and then push to master when we're ready to deploy.* 
