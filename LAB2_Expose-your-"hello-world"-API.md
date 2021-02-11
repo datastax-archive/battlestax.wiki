@@ -225,7 +225,7 @@ $(npm bin)/jest test/helloWorld.test.js --coverage --setupFiles dotenv/config --
 ```
 
 #### 📗 Expected output
-![test functions output](https://github.com/DataStax-Examples/battlestax/blob/wiki_updates/tutorial/gitpod-hello-world.png)
+![test functions output](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-hello-world.png)
 
 ### [🔝](#%EF%B8%8F-table-of-contents)
 
