@@ -24,23 +24,25 @@ This might seem like an odd step, but will allow you to keep your place in the i
 >![Template CTRL click](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/template-ctrl-click.png?raw=true)
 
 
-**✅ Step 1b. Fork repository into YOUR GitHub account**
+**✅ Step 1b. Use template to copy repository into YOUR GitHub account**
 
-✔ From the new tab you just launched, click on the **`Fork`** button up on the top right of the page.
+✔ From the new tab you just launched, click on the **`Use this template`** button up on the top right of the page.
 
->![Template CTRL click](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/github-fork-repo.png?raw=true)
+>![Template CTRL click](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/template-click-use-template.png?raw=true)
 
-✔ On the **Fork battlestax** dialog, choose the repository you wish to fork the repo to. This should be to one of YOUR personal GitHub orgs.
+✔ On the **Create a new repository from battlestax** dialog, choose the repository you wish to fork the repo to. This should be to one of YOUR personal GitHub orgs.
 
->![Template create repo](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/github-fork-repo-whereto.png?raw=true)
+- Ensure to choose the **`Public`** option and **`include all branches`** then click the **`Create repository from template`** button
+
+>![Template create repo](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/template-create-repo.png?raw=true)
 
 It should only take a moment for **GitHub** to generate a new repository in your account.
 
 **✅ Step 1c. Navigate back to your place in the docs**
 
-✔ Once complete you should now have your own battlestax repo within YOUR account. Notice both the GitHub org is no longer `DataStax-Academy` and the text `forked from DataStax-Academy/battlestax`.
+✔ Once complete you should now have your own battlestax repo within YOUR account. Notice both the GitHub org is no longer `DataStax-Examples` and the text `generated from DataStax-Examples/battlestax`.
 
->![Template create repo](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/github-fork-repo-complete.png?raw=true)
+>![Template create repo](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/template-complete.png?raw=true)
 
 ✔ From there, navigate back to your place in the documentation and continue on with step **`Setup Netlify account`**
 
