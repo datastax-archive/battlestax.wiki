@@ -259,8 +259,10 @@ Using `Github UI`, merge your new branch to the master using a pull request.
 
 ✔️ Provide a comment and click `Create Pull Request`
 
-✔️ Once your tests have passed, click on `Merge Pull Request`
+✔️ Once your tests have passed, click on `Merge Pull Request`.
 >![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/setup-github-7.png?raw=true)
+
+_This is going to take a couple minutes as the merge process will install and run application tests automatically using GitHub actions._
 
 ✔️ Click on `Confirm Merge`
 >![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/setup-github-8.png?raw=true)
