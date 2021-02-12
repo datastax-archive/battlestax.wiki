@@ -33,9 +33,9 @@ To code during the workshop you can either use **your laptop** or the **Cloud-ba
     <p><i>Here we explain the Gitpod way</i></p>
   </summary>
 
-  > ✔ Gitpod is a cloud based IDE based on **Eclipse Theia** very similar to VSCode. You need to authenticate with your **Github** account and GitPod will initialize your workspace, building the solution. To initialize your environment click on the button below (CTRL + Click to open in new tab)
+  > ✔ Gitpod is a cloud based IDE based on **Eclipse Theia** very similar to VSCode. You need to authenticate with your **Github** account and GitPod will initialize your workspace, building the solution. To initialize your environment click on the **`Gitpod`** button in the top right hand corner of your new repository.
   > 
-  > [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/from-referrer/)
+  > [![Open in Gitpod](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-button-click.png?raw=true)]
   > 
   > ✔ At initialization **Gitpod** will download dependencies automatically (the `node_modules` folder should already be there).
   > 
@@ -254,10 +254,7 @@ Using `Github UI`, merge your new branch to the master using a pull request.
 ✔️ Select the **`myBranch`** branch in github, then click the **`Pull request`** button on the right
 >![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/setup-github-2.png?raw=true)
 
-✔️ IMPORTANT!!! Do not use the default base repository **`DataStax-Academy/battlestax`** !!!
->![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/setup-github-3.png?raw=true)
-
-✔️ Instead, click on the **`base respository`** dropdown and choose the battlestax repository from **YOUR** account
+✔️ Verify `base` displays **`base: master`** and `compare` displays **`compare: myBranch`**
 >![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/setup-github-4.png?raw=true)
 
 ✔️ Provide a comment and click `Create Pull Request`
