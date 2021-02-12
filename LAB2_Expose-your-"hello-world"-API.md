@@ -35,7 +35,7 @@ To code during the workshop you can either use **your laptop** or the **Cloud-ba
 
   > ✔ Gitpod is a cloud based IDE based on **Eclipse Theia** very similar to VSCode. You need to authenticate with your **Github** account and GitPod will initialize your workspace, building the solution. To initialize your environment click on the **`Gitpod`** button in the top right hand corner of your new repository.
   > 
-  > [![Open in Gitpod](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-button-click.png?raw=true)]
+  > ![Open in Gitpod](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-button-click.png?raw=true)
   > 
   > ✔ At initialization **Gitpod** will download dependencies automatically (the `node_modules` folder should already be there).
   > 
