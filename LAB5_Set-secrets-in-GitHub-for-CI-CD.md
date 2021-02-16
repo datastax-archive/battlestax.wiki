@@ -32,7 +32,7 @@ After each commit a workflow is initialized to **BUILD** your project, **EXECUTE
 ![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/setup-github-1.png?raw=true)
 
 <p align="center">
-<a href="../../battlestax/wiki/LAB4_Verify-and-Deploy-in-Netlify">
- <img src="https://dabuttonfactory.com/button.png?t=LAB4+-+Verify+and+Deploy+in+Netlify&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+<a href="../../battlestax/wiki/LAB6_Set-environment-variables-in-Netlify">
+ <img src="https://dabuttonfactory.com/button.png?t=LAB6+-+Set+environment+variables+in+Netlify&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
