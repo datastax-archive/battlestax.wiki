@@ -33,7 +33,8 @@
 3. [Activate Cassandra awesome](LAB3_Create-your-Astra-instance#3-activate-cassandra-awesome)
 
 🛠️ **[VII - Set environment variables in your application](LAB4_Set-environment-variables-in-your-application)**
-1. [Set environment variables in code](LAB4_Set-environment-variables-in-your-application#1-set-environment-variables-in-code)
+1. [Copy Astra database environment variables](#1-copy-astra-database-environment-variables)
+2. [Create .env file and paste in environment variables](#2-create-env-file-and-paste-in-environment-variables)
 
 🛠️ **[VIII - Set secrets in GitHub for CI/CD](LAB5_Set-secrets-in-GitHub-for-CI-CD)**
 1. [Configure secrets in GitHub](LAB5_Set-secrets-in-GitHub-for-CI-CD#1-configure-secrets-in-github)
