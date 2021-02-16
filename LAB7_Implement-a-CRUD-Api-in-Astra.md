@@ -1,4 +1,4 @@
-# ⚒️ Creating the insertGame Netlify endpoint
+# ⚒️ Implement a CRUD Api in Astra
 
 **Objectives**
 
