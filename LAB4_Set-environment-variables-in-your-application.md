@@ -8,7 +8,7 @@ In this step, we will:
 **We will cover:**
 
 1. [Copy Astra database environment variables](#1-copy-astra-database-environment-variables)
-2. [Create .env file and paste in environment variables](#2-create-.env-file-and-paste-in-environment-variables)
+2. [Create .env file and paste in environment variables](#2-create-env-file-and-paste-in-environment-variables)
 
 ### ✅ Step 1: Copy Astra database environment variables
 
