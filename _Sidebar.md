@@ -29,9 +29,8 @@
 
 🛠️ **[VI - Create your Astra instance](LAB3_Create-your-Astra-instance)**
 1. [Register and Sign In to Astra](LAB3_Create-your-Astra-instance#1-register-and-sign-in-to-astra)
-2. [Choose the free plan and select your region](LAB3_Create-your-Astra-instance#2-choose-the-free-plan-and-select-your-region)
-3. [Configure and create your database](LAB3_Create-your-Astra-instance#3-configure-and-create-your-database)
-4. [Activate Cassandra awesome](LAB3_Create-your-Astra-instance#4-activate-cassandra-awesome)
+2. [Configure and create your database](LAB3_Create-your-Astra-instance#2-configure-and-create-your-database)
+3. [Activate Cassandra awesome](LAB3_Create-your-Astra-instance#3-activate-cassandra-awesome)
 
 🛠️ **[VII - Set environment variables in your application](LAB4_Set-environment-variables-in-your-application)**
 1. [Set environment variables in code](LAB4_Set-environment-variables-in-your-application#1-set-environment-variables-in-code)
