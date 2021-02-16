@@ -65,7 +65,7 @@ The status will change to `Active` when the database is ready, this will only ta
 Awesome! Let's move on to the next section.
 
 <p align="center">
-<a href="../../battlestax/wiki/LAB5_Verify-and-Deploy-in-Netlify">
- <img src="https://dabuttonfactory.com/button.png?t=LAB5+-+Setup+your+IDE&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+<a href="../../battlestax/wiki/LAB4_Set-environment-variables-in-your-application">
+ <img src="https://dabuttonfactory.com/button.png?t=LAB4+-+Set+environment+variables&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
