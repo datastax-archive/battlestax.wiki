@@ -207,6 +207,8 @@ Let us show you this one today
 1. 🎥 [What is Content Delivery Network, by Ryan Sumner (4:32 min)](https://www.youtube.com/watch?v=Bsq5cKkS33I)
 2. 🎥 [What is a CDN and why Developers should Care about using one (GOTO 2016) by Artur Bergman (32:10 min)](https://www.youtube.com/watch?v=farO15_0NUQ)
 
+#### Ok, let's move on and get into our first lab.
+
 <p align="center">
 <a href="../../battlestax/wiki/LAB1_Setup-and-deploy-your-first-app">
  <img src="https://dabuttonfactory.com/button.png?t=LAB1+-+Setup+and+Deploy&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
