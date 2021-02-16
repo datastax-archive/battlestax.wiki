@@ -38,7 +38,7 @@ You should now have something like:
 ✔ Once complete click **`Save`** and you are good to go.
 
 <p align="center">
-<a href="../../battlestax/wiki/LAB4_Verify-and-Deploy-in-Netlify">
- <img src="https://dabuttonfactory.com/button.png?t=LAB4+-+Verify+and+Deploy+in+Netlify&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+<a href="../../battlestax/wiki/LAB7_Implement-a-CRUD-Api-in-Astra">
+ <img src="https://dabuttonfactory.com/button.png?t=LAB7+-+Implement+a+CRUD+Api+in+Astra&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
