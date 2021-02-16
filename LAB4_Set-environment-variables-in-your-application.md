@@ -61,7 +61,7 @@ _The following instructions are the same whether using GitPod or a local IDE._
 ![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-env.png?raw=true)
 
 <p align="center">
-<a href="../../battlestax/wiki/LAB5_Verify-and-Deploy-in-Netlify">
- <img src="https://dabuttonfactory.com/button.png?t=LAB5+-+Setup+your+IDE&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+<a href="../../battlestax/wiki/LAB5_Set-secrets-in-GitHub-for-CI-CD">
+ <img src="https://dabuttonfactory.com/button.png?t=LAB5+-+Set+secrets+in+GitHub+for+CI%2FCD&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
