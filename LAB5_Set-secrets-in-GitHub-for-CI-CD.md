@@ -27,7 +27,7 @@ In this step, we'll use the **same exact** environment variables we just set in 
 
 ![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/setup-github-1.png?raw=true)
 
-You should repeat this step for each of the variables listed below.
+✅ Repeat this step for each of the variables listed below.
 ```shell
 ASTRA_DB_USERNAME=battle_user
 ASTRA_DB_PASSWORD=battle_password1
@@ -37,9 +37,8 @@ ASTRA_DB_REGION=[the value you retrieved above from YOUR database]
 GAMES_COLLECTION=games
 ```
 
-These values are used to connect unit and functional tests defined in your GitHub actions and application to the database when they execute. Since the database is needed for our application to fully function, our tests expect database connectivity to pass.
-
 ## 2. Verify your secrets
+These values are used to connect unit and functional tests defined in your GitHub actions and application to the database when they execute. Since the database is needed for our application to fully function, our tests expect database connectivity to pass.
 
 This should look like:
 
