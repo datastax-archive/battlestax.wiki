@@ -25,7 +25,7 @@ _ehem...for those of you familiar with Apache Cassandra, yes, I just said you co
 
 ### 1. Register and Sign In to Astra
 
-### ✅ Step 1. Use the dialogs to create and account and/or sign in
+### ✅ Step 1a. Use the dialogs to create and account and/or sign in
 You can use your `Github`, `Google` accounts or register with an `email`.
 
 Make sure to chose a password with minimum 8 characters, containing upper and lowercase letters, at least one number and special character
