@@ -24,7 +24,7 @@ _ehem...for those of you familiar with Apache Cassandra, yes, I just said you co
 
 `ASTRA` service is available at url [https://astra.datastax.com](https://dtsx.io/workshop). `ASTRA` is the simplest way to run Cassandra with zero operations at all - just push the button and get your cluster. `Astra` offers **5 Gb Tier Free Forever** and you **don't need a credit card** or anything to sign-up and use it. 
 
-### ✅ Step 1. Register (if needed) and Sign In to Astra
+### ✅ 1. Register (if needed) and Sign In to Astra
 You can use your `Github`, `Google` accounts or register with an `email`.
 
 Make sure to chose a password with minimum 8 characters, containing upper and lowercase letters, at least one number and special character
@@ -36,7 +36,7 @@ Make sure to chose a password with minimum 8 characters, containing upper and lo
 
 ![Login Image](https://github.com/datastaxdevs/shared-assets/blob/master/astra/signin-raw.png?raw=true)
 
-### ✅ Step 2. Choose the free plan and select your region
+### ✅ 2. Choose the free plan and select your region
 1. **Select the Serverless free tier**: 5GB storage, no obligation
 2. **Select the region**: This is the region where your database will reside physically (choose one close to you or your users). For people in EMEA please use `europe-west1` idea here is to reduce latency.
 3. **Click `Configure Database`**
@@ -45,7 +45,7 @@ _Note: The cloud provider `GCP` is chosen by default when using the **FREE** tie
 
 ![pic](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/astra-choose-a-plan-annotated.png?raw=true)
 
-### ✅ Step 3. Configure and create your database
+### ✅ 3. Configure and create your database
 _Note: We've given you all of the values you need with each instruction. While Astra allows you to fill in these fields with values of your own choosing, **please follow our reccomendations to make the rest of the exercises easier to follow. If you don't, you are on your own! :)**_
 
 4. **Fill in the database name** - `battlestax_db.`
@@ -56,7 +56,7 @@ _Note: We've given you all of the values you need with each instruction. While A
 
 ![my-pic](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/astra-create-and-configure-annotated.png?raw=true)
 
-### ✅ Step 4. Activate Cassandra awesome
+### ✅ 4. Activate Cassandra awesome
 Honestly, there's not much to do here, but wait a couple minutes for your Astra database to start up. Once completed, you will have a fully managed Apache Cassandra database ready to rock and power your app.
 
 You will see your new database `Pending` in the Dashboard.
