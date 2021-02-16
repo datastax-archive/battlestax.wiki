@@ -310,9 +310,11 @@ Ok, that was arguably a lot of stuff, but we wanted to break down the process at
 
 In the future, we won't break it down quite so much, but feel free to use this section as a reference as we move forward.
 
-Before moving on, take a moment to let this sink in. You just deployed an app with a serverless function to production over a globally supported CDN using a full CI/CD pipeline all by merging your code into master. Boom!
+**Before moving on, take a moment to let this sink in. You just deployed an app with a serverless function to production over a globally supported CDN using a full CI/CD pipeline all by merging your code into master. Boom!**
 
 ### [🔝](#%EF%B8%8F-table-of-contents)
+
+#### Now let's learn more about Astra and Stargate before moving to the next lab.
 
 <p align="center">
 <a href="../../battlestax/wiki/CONCEPT3_What-are-DataStax-Astra-and-Stargate">
