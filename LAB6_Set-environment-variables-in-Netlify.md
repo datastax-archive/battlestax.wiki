@@ -1,0 +1,42 @@
+# ⚒️ Set environment variables in Netlify
+
+**Objectives**
+
+In this step, we will:
+- Set environment variables in Netlify for database connectivity in production deployments
+
+**We will cover:**
+
+1. [Create your Astra instance](#1-create-your-astra-instance)
+2. [Setup your environment](#2-setup-your-environment)
+
+### ✅ Step 1: Set environment variables in Netlify
+
+✔ Go back to **Netlify** and navigate to **`Site settings`** in the toolbar, then choose **`Build & deploy`** from the menu on the left.
+
+>![Netlify vars site settings](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-vars-site-settings.png?raw=true)
+
+✔ Scroll down to the **`Environment variables`** section and choose **`Edit variables`**.
+
+>![Netlify vars build edit](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-vars-build-edit.png?raw=true)
+
+✔ Click `New variable` to add each key/value pair, one for each variable listed below.
+
+`ASTRA_DB_USERNAME=battle_user`<br/>
+`ASTRA_DB_PASSWORD=battle_password1`<br/>
+`ASTRA_DB_KEYSPACE=battlestax`<br/>
+`ASTRA_DB_ID=[the value you retrieved above from YOUR database]`<br/>
+`ASTRA_DB_REGION=[the value you retrieved above from YOUR database]`<br/>
+`GAMES_COLLECTION=games`
+
+You should now have something like:
+
+![Netlify vars build edit save](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-vars-build-edit-save.png?raw=true)
+
+✔ Once complete click **`Save`** and you are good to go.
+
+<p align="center">
+<a href="../../battlestax/wiki/LAB4_Verify-and-Deploy-in-Netlify">
+ <img src="https://dabuttonfactory.com/button.png?t=LAB4+-+Verify+and+Deploy+in+Netlify&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+</a>
+</p>
