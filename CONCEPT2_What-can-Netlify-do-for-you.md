@@ -60,11 +60,11 @@ That's it. Once a function is implemented in this fashion it will be deployed as
 
 ![netlify functions cloud](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-functions-cloud.png)
 
-Ok, let's do this ourselves in the next exercise.
-
 ## 4. Want to learn more ?
 
 - 📄  This [document](https://docs.netlify.com/functions/configure-and-deploy/#configure-the-functions-folder) goes into details about implementing **serverless** functions with Netlify and this [tutorial](https://kentcdodds.com/blog/super-simple-start-to-netlify-functions) spells it out. 
+
+#### Alrighty, let's do this ourselves in the next exercise. See you there.
 
 <p align="center">
 <a href="../../battlestax/wiki/LAB2_Expose-your-%22hello-world%22-API">
