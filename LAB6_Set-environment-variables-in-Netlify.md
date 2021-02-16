@@ -7,8 +7,8 @@ In this step, we will:
 
 **We will cover:**
 
-1. [Create your Astra instance](#1-create-your-astra-instance)
-2. [Setup your environment](#2-setup-your-environment)
+1. [Set environment variables in Netlify](#1-set-environment-variables-in-netlify)
+2. [Verify your environment variables](#2-verify-your-environment-variables)
 
 ### ✅ Step 1: Set environment variables in Netlify
 
@@ -28,6 +28,8 @@ In this step, we will:
 `ASTRA_DB_ID=[the value you retrieved above from YOUR database]`<br/>
 `ASTRA_DB_REGION=[the value you retrieved above from YOUR database]`<br/>
 `GAMES_COLLECTION=games`
+
+### ✅ Step 2: Verify your environment variables
 
 You should now have something like:
 
