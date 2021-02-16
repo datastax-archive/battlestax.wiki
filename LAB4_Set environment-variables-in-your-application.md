@@ -1,4 +1,4 @@
-# ⚒️ Setup your IDE
+# ⚒️ Set environment variables in your application
 
 **Objectives**
 
