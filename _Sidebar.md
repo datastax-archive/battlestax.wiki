@@ -22,7 +22,7 @@
 3. [Merge back to master](LAB2_Expose-your-%22hello-world%22-API#3-merge-back-to-master)
 4. [Check your deployment in Netlify](LAB2_Expose-your-%22hello-world%22-API#4-check-your-deployment-in-netlify)
 
-📚 **[V - What are DataStax Astra and Stargate](CONCEPT3_What-are-DataStax-Astra-and-Stargate)
+📚 **[V - What are DataStax Astra and Stargate](CONCEPT3_What-are-DataStax-Astra-and-Stargate)**
 1. [Introduction to Astra](CONCEPT3_What-are-DataStax-Astra-and-Stargate#1-introduction-to-astra)
 2. [Introduction to Stargate](CONCEPT3_What-are-DataStax-Astra-and-Stargate#2-introduction-to-stargate)
 3. [Want to know More](CONCEPT3_What-are-DataStax-Astra-and-Stargate#3-want-to-know-more-)
