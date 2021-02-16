@@ -27,16 +27,31 @@
 2. [Introduction to Stargate](CONCEPT3_What-are-DataStax-Astra-and-Stargate#2-introduction-to-stargate)
 3. [Want to know More](CONCEPT3_What-are-DataStax-Astra-and-Stargate#3-want-to-know-more-)
 
-🛠️ **[VI - Implement a CRUD Api in Astra](LAB3_Implement-a-CRUD-Api-in-Astra)**
-1. [Create your Astra instance](LAB3_Implement-a-CRUD-Api-in-Astra#1-create-your-astra-instance)
-2. [Setup your environment](LAB3_Implement-a-CRUD-Api-in-Astra#2-setup-your-environment)
-3. [Creating the `insertGame` Netlify endpoint](LAB3_Implement-a-CRUD-Api-in-Astra#3-creating-the-insertgame-netlify-endpoint)
-4. [Connect to Astra](LAB3_Implement-a-CRUD-Api-in-Astra#4-connect-to-astra)
-5. [Hook it all together](LAB3_Implement-a-CRUD-Api-in-Astra#5-hook-it-all-together)
-6. [Running TDD tests](LAB3_Implement-a-CRUD-Api-in-Astra#6-running-tdd-tests)
+🛠️ **[VI - Create your Astra instance](LAB3_Create-your-Astra-instance)**
+1. [Register and Sign In to Astra](LAB3_Create-your-Astra-instance#1-register-and-sign-in-to-astra)
+2. [Choose the free plan and select your region](LAB3_Create-your-Astra-instance#2-choose-the-free-plan-and-select-your-region)
+3. [Configure and create your database](LAB3_Create-your-Astra-instance#3-configure-and-create-your-database)
+4. [Activate Cassandra awesome](LAB3_Create-your-Astra-instance#4-activate-cassandra-awesome)
 
-🛠️ **[VII - Verify and Deploy in Netlify](LAB4_Verify-and-Deploy-in-Netlify)**
+🛠️ **[VII - Set environment variables in your application](LAB4_Set-environment-variables-in-your-application)**
+1. [Set environment variables in code](LAB4_Set-environment-variables-in-your-application#1-set-environment-variables-in-code)
+
+🛠️ **[VIII - Set secrets in GitHub for CI/CD](LAB5_Set-secrets-in-GitHub-for-CI-CD)**
+1. [Configure secrets in GitHub](LAB5_Set-secrets-in-GitHub-for-CI-CD#1-configure-secrets-in-github)
+2. [Verify your secrets](LAB5_Set-secrets-in-GitHub-for-CI-CD#2-verify-your-secrets)
+
+🛠️ **[IX - Set environment variables in Netlify](LAB6_Set-environment-variables-in-Netlify)**
+1. [Set environment variables in Netlify](LAB6_Set-environment-variables-in-Netlify#1-set-environment-variables-in-netlify)
+2. [Verify your environment variables](LAB6_Set-environment-variables-in-Netlify#2-verify-your-environment-variables)
+
+🛠️ **[X - Implement a CRUD Api in Astra](LAB7_Implement-a-CRUD-Api-in-Astra)**
+1. [Creating the `insertGame` Netlify endpoint](LAB7_Implement-a-CRUD-Api-in-Astra#1-creating-the-insertgame-netlify-endpoint)
+2. [Connect to Astra](LAB7_Implement-a-CRUD-Api-in-Astra#2-connect-to-astra)
+3. [Hook it all together](LAB7_Implement-a-CRUD-Api-in-Astra#3-hook-it-all-together)
+4. [Running TDD tests](LAB7_Implement-a-CRUD-Api-in-Astra#4-running-tdd-tests)
+
+🛠️ **[XI - Verify and Deploy in Netlify](LAB8_Verify-and-Deploy-in-Netlify)**
 1. [Merge back to master](LAB4_Verify-and-Deploy-in-Netlify#1-merge-back-to-master)
 2. [Verify your deployment in Netlify](LAB4_Verify-and-Deploy-in-Netlify#2-verify-your-deployment-in-netlify)
 
-📚 **[VIII - Resources](Resources)**
+📚 **[XII - Resources](Resources)**
