@@ -12,6 +12,7 @@ In this step, we will:
 2. [Connect to Astra](#2-connect-to-astra)
 3. [Hook it all together](#3-hook-it-all-together)
 4. [Running TDD tests](#4-running-tdd-tests)
+5. [Verify document creation](#5-verify-document-creation)
 
 ## 1. Creating the `insertGame` Netlify endpoint
 
@@ -158,6 +159,8 @@ npm run test:functions
 ![test functions output](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/step-1-test-functions.png)
 
 ### [🔝](#)
+
+## 5. Verify document creation
 
 Great job! Let's move to the next section.
 
