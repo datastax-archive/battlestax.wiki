@@ -40,6 +40,7 @@ ASTRA_DB_ID=[the value you retrieved above from YOUR database]
 ASTRA_DB_REGION=[the value you retrieved above from YOUR database]
 GAMES_COLLECTION=games
 ```
+### _BIG note: You should never commit secrets as code to your repository. Instead, use GitHub secrets as we are here to ensure your protected information is not sitting out in the open._
 
 ## 2. Verify your secrets
 These values are used to connect unit and functional tests defined in your GitHub actions and application to the database when they execute. Since the database is needed for our application to fully function, our tests expect database connectivity to pass.
