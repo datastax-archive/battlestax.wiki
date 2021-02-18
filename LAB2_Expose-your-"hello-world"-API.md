@@ -245,7 +245,7 @@ git commit -m "Merging helloWorld into master"
 git push --set-upstream origin myBranch
 ```
 
-Once you've pushed your changes go back to your repository in GitHub and create a pull request to merge our step-1 branch changes into master. **_Ensure that you are merging back into your YOUR master branch_**.
+Once you've pushed your changes go back to your repository in GitHub create a pull request to merge your `myBranch` changes into master. **_Ensure that you are merging back into your YOUR master branch_**.
 
 ### ✅ Step 3b. Create a GitHub pull request for your helloWorld changes
 
