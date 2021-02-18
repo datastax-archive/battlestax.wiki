@@ -39,6 +39,7 @@
 🛠️ **[VIII - Set secrets in GitHub for CI/CD](LAB5_Set-secrets-in-GitHub-for-CI-CD)**
 1. [Configure secrets in GitHub](LAB5_Set-secrets-in-GitHub-for-CI-CD#1-configure-secrets-in-github)
 2. [Verify your secrets](LAB5_Set-secrets-in-GitHub-for-CI-CD#2-verify-your-secrets)
+3. [How is this all working ?](LAB5_Set-secrets-in-GitHub-for-CI-CD#3-how-is-this-all-working-)
 
 🛠️ **[IX - Set environment variables in Netlify](LAB6_Set-environment-variables-in-Netlify)**
 1. [Set environment variables in Netlify](LAB6_Set-environment-variables-in-Netlify#1-set-environment-variables-in-netlify)
