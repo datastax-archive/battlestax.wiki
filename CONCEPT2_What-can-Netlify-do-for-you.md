@@ -68,6 +68,6 @@ That's it. Once a function is implemented in this fashion it will be deployed as
 
 <p align="center">
 <a href="../../battlestax/wiki/LAB2_Expose-your-%22hello-world%22-API">
- <img src="https://dabuttonfactory.com/button.png?t=LAB2+-+Serverless+Hello+World&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+ <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+LAB2&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
