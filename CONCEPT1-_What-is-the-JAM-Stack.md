@@ -211,6 +211,6 @@ Let us show you this one today
 
 <p align="center">
 <a href="../../battlestax/wiki/LAB1_Setup-and-deploy-your-first-app">
- <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+LAB1&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+ <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+LAB1%3A+Setup+and+Deploy&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
