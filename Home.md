@@ -30,6 +30,6 @@ It doesn't matter if you join our workshop live or you prefer to do at your own 
 
 <p align="center">
 <a href="../../battlestax/wiki/CONCEPT1-_What-is-the-JAM-Stack">
- <img src="https://dabuttonfactory.com/button.png?t=Move+to+JAMStack&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+ <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+JAMStack&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
