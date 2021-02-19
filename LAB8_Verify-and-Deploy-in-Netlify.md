@@ -25,7 +25,7 @@ git push
 ### ✅ Step 2a: Create a PR in GitHub to kick off CI/CD pipeline and Deploy Preview in Netlify
 ✔️  Once you've completed the **`push`** command above go back to **YOUR** battlestax repository in **Github** and create a Pull Request to merge the changes into master. Use the same exact process we used in LAB2 to do this. 
 
-_If you need a refresher go [HERE](LAB2_Expose-your-%22hello-world%22-API#3-merge-back-to-master) and then come back here to finish your deployment._
+_If you need a refresher go [HERE](LAB2_Expose-your-%22hello-world%22-API#-step-3b-create-a-github-pull-request-for-your-helloworld-changes) and then come back here to finish your deployment._
 
 ## 2. Verify your deployment in Netlify
 
