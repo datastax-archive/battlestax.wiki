@@ -102,7 +102,7 @@ Finally, we are going to try to take all our configuration infomation stored in 
 
 For a **FULL** code solution to this section **`right-click`** the image below and choose **`Open Link in New Tab`**.
 
-[![Code solution](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/step-1-code-solution.png?raw=true)](https://github.com/DataStax-Academy/battlestax/pull/2/files)
+[![Code solution](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/step-1-code-solution.png?raw=true)](https://github.com/DataStax-Academy/battlestax/blob/0443dc38b0b31cc4b82d54f0624e822cd1a00398/functions/insertGame.js)
 
 ## 4. Running TDD tests
 
@@ -116,11 +116,13 @@ We are provided with test cases `test/insertGame.test.js` that will check for th
 
 We are going to use `faker.js`, a JavaScript library for generating mock data. This mock data is useful when building and testing our application. Hence, we should `require` the faker library.
 
+### There is no need to copy this code, it is already implemented for you
+
 ```javascript
 const faker = require("faker");
 ```
 
-✔️  _TEST 1_: Our API should make the game document. We need to test to see if the `insertGame` function actually does that:
+_TEST 1_: Our API should make the game document. We need to test to see if the `insertGame` function actually does that:
 
 ```javascript
 const gameId = faker.helpers.replaceSymbols("????");
@@ -131,13 +133,15 @@ it("should create a game document", async () => {
     body: '{"user":"me"}',
   });
   expect(response.statusCode).toBe(200);
-});
+}, 3000);
 ```
 
 We use a simple async function to do this. `faker.helpers.replaceSymbols("????")` will create a sample game id for the path, and some user data in the
 body. As successful test run will return a `200`.
 
-✔️  _TEST 2_ : Our function must not be able to create a game document with a valid game id
+### There is no need to copy this code, it is already implemented for you
+
+_TEST 2_ : Our function must not be able to create a game document with a valid game id
 ```javascript
 it("shouldn't create a game document without a game id", async () => {
   const response = await insertGame.handler({ path: "insertGame" });
@@ -146,6 +150,18 @@ it("shouldn't create a game document without a game id", async () => {
 ```
 We ensure that our function cannot go ahead and create a game, unless it has been provided with a valid game id.
 
+### ✅ Step 4a: Remove `.skip` from tests
+Some of you may have noticed `.skip` in both of the insertGame.test.js examples. If we are going to run these tests we obviously don't want to skip them. Remove `.skip` from both examples in order to ensure our insertGame tests run.
+
+![test functions skip](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-edit-insertGame-test.png?raw=true)
+
+Once complete your tests should look like this.
+
+![test functions result](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-edit-insertGame-test-result.png?raw=true)
+
+_You might be curious why we added `.skip` in the first place. Per regular TDD development processes we start with tests, then create code based off of those tests. We already had the test cases implemented for you. The code wasn't ready until you just completed it a moment ago so now we are ready to move forward and run our tests._
+
+### ✅ Step 4b: Execute tests
 Now let's run our tests to see if our function works.
 
 📘 **Command to execute**
@@ -161,8 +177,24 @@ npm run test:functions
 ### [🔝](#)
 
 ## 5. Verify document creation
+Ok, last part for this section. If our tests were successful we should now have document data in our database. Let's go check and see if that was the case.
 
-Great job! Let's move to the next section.
+### ✅ Step 5a: Verify documents in database
+Open Astra UI, show the `CQL Console` and execute the following command (here *`battlestax`* is your keyspace and *`games`* your collection name - if you chose another names adapt the query accordingly).
+
+📘 **Command to execute**
+
+```SQL
+SELECT key, text_value FROM battlestax.games;
+```
+
+You should have a result that looks like the following image. If you see the game you just created in this list you know your application is properly hooked up to your database via the document API.
+
+![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-createsite-9.png?raw=true)
+
+_If you are curious run the tests again and then execute the above query once more. You should see a new entry every time you run a test._
+
+#### Great job! Let's move to the next section and push our code to production.
 
 <p align="center">
 <a href="../../battlestax/wiki/LAB8_Verify-and-Deploy-in-Netlify">
