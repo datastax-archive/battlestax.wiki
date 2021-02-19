@@ -10,8 +10,9 @@ In this **step 4** we will:
 2. [Verify your deployment in Netlify](#2-verify-your-deployment-in-netlify)
 
 ## 1. Merge back to master
-
 Now it's time to merge ALL of the changes from the last 3 sections back to master.  This will kick off an automated deploy to Netlify and get our changes ready for production.
+
+### ✅ Step 1a: Merge back to master
 
 📘 **Commands to execute**
 
@@ -21,7 +22,10 @@ git commit -m "Merging insertGame and insertGame.test.js into master"
 git push
 ```
 
-✔️  Once you've completed the **`push`** command above go back to **YOUR** battlestax repository in **Github** and create a Pull Request to merge the changes into master. Use the same exact process we used in Step01 to do this. If you need a refresher go [HERE](./README_step01.md#3-merge-back-to-master) and then come back here to finsih your deployment.
+### ✅ Step 2a: Create a PR in GitHub to kick off CI/CD pipeline and Deploy Preview in Netlify
+✔️  Once you've completed the **`push`** command above go back to **YOUR** battlestax repository in **Github** and create a Pull Request to merge the changes into master. Use the same exact process we used in LAB2 to do this. 
+
+_If you need a refresher go [HERE](LAB2_Expose-your-%22hello-world%22-API#3-merge-back-to-master) and then come back here to finish your deployment._
 
 ## 2. Verify your deployment in Netlify
 
@@ -31,9 +35,10 @@ git push
 
 
 ✔️  Once clicked you should see a display like the following:
+
 ![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-createsite-8.png?raw=true)
 
-If you start new games it will create a new record in the database. If you want to validate this behavirour click on `START NEW GAME`.
+If you start new games it will create a new record in the database. If you want to validate this behavior click on `START NEW GAME`.
 
 ✔️  Open Astra UI, show the `CQL Console` and execute the following command (here *battlestax* is your keyspace and *games* your collection name - if you chose another names adapt the query accordingly).
 
