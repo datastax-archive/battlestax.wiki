@@ -72,7 +72,7 @@ The status will change to `Active` when the database is ready, this will only ta
 
 ![my-pic](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/astra-dashboard-active.png?raw=true)
 
-#### Awesome! Let's move on to the next section.
+#### Awesome! While you are waiting for your database to startup feel free to move to the next section.
 
 <p align="center">
 <a href="../../battlestax/wiki/LAB4_Set-environment-variables-in-your-application">
