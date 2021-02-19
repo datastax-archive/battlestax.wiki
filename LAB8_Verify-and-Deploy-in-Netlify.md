@@ -66,7 +66,6 @@ If you got to this point you have now...
 - without ever touching a server, deploying back-end code, or needing to talk to your IT folks _(no harm meant to my IT friends)_. 
 
 ```shell
-
  (                   (       (             (     
  )\ )                )\ )    )\ )          )\ )  
 (()/( (   (   (  (  (()/( ( (()/(       ( (()/(  
@@ -75,8 +74,7 @@ If you got to this point you have now...
 | |  | __\ \ / /| __| |  | __|   \  | | | | _ \  
 | |__| _| \ V / | _|| |__| _|| |) | | |_| |  _/  
 |____|___| \_/  |___|____|___|___/   \___/|_|    
-                                                                                                                                                                                                            
-```
+```                                       
 
 ### If your app goes viral this tech stack will scale with you.
 
