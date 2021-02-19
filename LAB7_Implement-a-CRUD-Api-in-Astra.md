@@ -166,6 +166,6 @@ Great job! Let's move to the next section.
 
 <p align="center">
 <a href="../../battlestax/wiki/LAB8_Verify-and-Deploy-in-Netlify">
- <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+LAB8&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+ <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+LAB8%3A+Verify+and+Deploy&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
