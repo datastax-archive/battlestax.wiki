@@ -24,6 +24,7 @@ The REST API is `stateless`, and therefore helps functions scale horizontally. H
 To code during the workshop you can either use **your laptop** or the **Cloud-based IDE** Gitpod with everything installed.
 
 ### Choose **ONE** of the following (GitPod or Local):
+----TODO: FOR GITPOD CHROME EXTENSION-----
 
 ---
 
