@@ -318,6 +318,6 @@ In the future, we won't break it down quite so much, but feel free to use this s
 
 <p align="center">
 <a href="../../battlestax/wiki/CONCEPT3_What-are-DataStax-Astra-and-Stargate">
- <img src="https://dabuttonfactory.com/button.png?t=Move+to+Astra+and+Stargate&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+ <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+Astra+and+Stargate&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
