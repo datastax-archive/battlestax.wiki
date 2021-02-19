@@ -19,7 +19,11 @@ Now it's time to merge ALL of the changes from the last 3 sections back to maste
 
 ```bash
 git add functions/insertGame.js test/insertGame.test.js
+```
+```bash
 git commit -m "Merging insertGame and insertGame.test.js into master"
+```
+```bash
 git push
 ```
 
