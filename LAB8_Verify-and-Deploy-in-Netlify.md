@@ -55,6 +55,6 @@ Now go take this knowledge and go create the next disruptive application.
 
 <p align="center">
 <a href="../../battlestax/wiki/Resources">
- <img src="https://dabuttonfactory.com/button.png?t=Move+to+Resources&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+ <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+Resources&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
