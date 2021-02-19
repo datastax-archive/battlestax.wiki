@@ -69,6 +69,6 @@ Do you see `"test"` and `"test:functions"` in the `package.json`? Now look back 
 
 <p align="center">
 <a href="../../battlestax/wiki/LAB6_Set-environment-variables-in-Netlify">
- <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+LAB6&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+ <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+LAB6%3A+Set+vars+in+Netlify&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
