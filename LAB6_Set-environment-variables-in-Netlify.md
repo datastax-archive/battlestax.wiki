@@ -39,6 +39,6 @@ You should now have something like:
 
 <p align="center">
 <a href="../../battlestax/wiki/LAB7_Implement-a-CRUD-Api-in-Astra">
- <img src="https://dabuttonfactory.com/button.png?t=LAB7+-+Implement+a+CRUD+Api+in+Astra&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+ <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+LAB7&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
