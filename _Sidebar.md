@@ -51,7 +51,8 @@
 4. [Running TDD tests](LAB7_Implement-a-CRUD-Api-in-Astra#4-running-tdd-tests)
 
 🛠️ **[XI - Verify and Deploy in Netlify](LAB8_Verify-and-Deploy-in-Netlify)**
-1. [Merge back to master](LAB4_Verify-and-Deploy-in-Netlify#1-merge-back-to-master)
-2. [Verify your deployment in Netlify](LAB4_Verify-and-Deploy-in-Netlify#2-verify-your-deployment-in-netlify)
+1. [Merge back to master](LAB8_Verify-and-Deploy-in-Netlify#1-merge-back-to-master)
+2. [Verify your deployment in Netlify](LAB8_Verify-and-Deploy-in-Netlify#2-verify-your-deployment-in-netlify)
+3. [Feel the enormity of your accomplishment](LAB8_Verify-and-Deploy-in-Netlify#3-feel-the-enormity-of-your-accomplishment)
 
 📚 **[XII - Resources](Resources)**
