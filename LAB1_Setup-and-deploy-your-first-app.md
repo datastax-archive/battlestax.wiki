@@ -46,8 +46,6 @@ It should only take a moment for **GitHub** to generate a new repository in your
 
 _The org **"SonicDMG"** you see there is just the example I used from my personal account. You will see a different organization in your case._
 
-✔ From there, navigate back to your place in the documentation and continue on with step **`Setup Netlify account`**
-
 ### [🔝](#%EF%B8%8F-table-of-contents)
 
 ## 2. Setup Netlify account
