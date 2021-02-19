@@ -63,18 +63,11 @@ If you got to this point you have now...
 - using **serverless** functions 
 - that are globally available via **Netlify** 
 - all backed by the top NoSQL distributed database Apache Cassandra on **DataStax Astra** 
-- without ever touching a server, deploying back-end code, or needing to talk to your IT folks _(no harm meant to my IT friends)_. 
+- without ever touching a server, deploying back-end code, or needing to talk to your IT folks _(no harm meant to my IT friends)_.                                     
 
-```shell
- (                   (       (             (     
- )\ )                )\ )    )\ )          )\ )  
-(()/( (   (   (  (  (()/( ( (()/(       ( (()/(  
- /(_)))\  )\  )\ )\  /(_)))\ /(_))      )\ /(_)) 
-(_)) ((_)((_)((_|(_)(_)) ((_|_))_    _ ((_|_))   
-| |  | __\ \ / /| __| |  | __|   \  | | | | _ \  
-| |__| _| \ V / | _|| |__| _|| |) | | |_| |  _/  
-|____|___| \_/  |___|____|___|___/   \___/|_|    
-```                                       
+![](https://media.giphy.com/media/u1k1kpDZSw5sA/giphy.gif)
+
+![](https://media.giphy.com/media/67oWKfDkwuFpByHv3j/giphy.gif)
 
 ### If your app goes viral this tech stack will scale with you.
 
