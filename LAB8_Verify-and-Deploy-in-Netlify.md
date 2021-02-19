@@ -56,7 +56,30 @@ You should have a result that looks like the following image. If you see the gam
 ### [🔝](#)
 
 ## 3. Feel the enormity of your accomplishment
-Alrighty, let's sum all this up. If you got to this point you have now deployed an application through a **CI/CD** pipeline with **GitHub Actions** using **serverless** functions that are globally available via **Netlify** all backed by the top NoSQL distributed database Apache Cassandra on **DataStax Astra** without ever touching a server, deploying back-end code, or needing to talk to your IT folks _(no harm meant to my IT friends)_. 
+Alrighty, let's sum all this up. 
+If you got to this point you have now...
+ 
+- deployed an application through a **CI/CD** pipeline with **GitHub Actions** 
+- using **serverless** functions 
+- that are globally available via **Netlify** 
+- all backed by the top NoSQL distributed database Apache Cassandra on **DataStax Astra** 
+- without ever touching a server, deploying back-end code, or needing to talk to your IT folks _(no harm meant to my IT friends)_. 
+
+```shell                                                                                                                          
+ ____             ______    ____      ____      ______    ____             ______        _____          ____   ____      _____   
+|    |        ___|\     \  |    |    |    | ___|\     \  |    |        ___|\     \   ___|\    \        |    | |    | ___|\    \  
+|    |       |     \     \ |    |    |    ||     \     \ |    |       |     \     \ |    |\    \       |    | |    ||    |\    \ 
+|    |       |     ,_____/||    |    |    ||     ,_____/||    |       |     ,_____/||    | |    |      |    | |    ||    | |    |
+|    |  ____ |     \--'\_|/|    |    |    ||     \--'\_|/|    |  ____ |     \--'\_|/|    | |    |      |    | |    ||    |/____/|
+|    | |    ||     /___/|  |    |    |    ||     /___/|  |    | |    ||     /___/|  |    | |    |      |    | |    ||    ||    ||
+|    | |    ||     \____|\ |\    \  /    /||     \____|\ |    | |    ||     \____|\ |    | |    |      |    | |    ||    ||____|/
+|____|/____/||____ '     /|| \ ___\/___ / ||____ '     /||____|/____/||____ '     /||____|/____/|      |\___\_|____||____|       
+|    |     |||    /_____/ | \ |   ||   | / |    /_____/ ||    |     |||    /_____/ ||    /    | |      | |    |    ||    |       
+|____|_____|/|____|     | /  \|___||___|/  |____|     | /|____|_____|/|____|     | /|____|____|/        \|____|____||____|       
+  \(    )/     \( |_____|/     \(    )/      \( |_____|/   \(    )/     \( |_____|/   \(    )/             \(   )/    \(         
+   '    '       '    )/         '    '        '    )/       '    '       '    )/       '    '               '   '      '         
+                     '                             '                          '                                                  
+```
 
 ### If your app goes viral this tech stack will scale with you.
 
@@ -64,7 +87,7 @@ Alrighty, let's sum all this up. If you got to this point you have now deployed 
 
 ### Now go take this knowledge and go create the next disruptive application.
 
-#### And don't forget to check out our extra resources using the button below.
+### And don't forget to check out our extra resources using the button below.
 <p align="center">
 <a href="../../battlestax/wiki/Resources">
  <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+Resources&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
