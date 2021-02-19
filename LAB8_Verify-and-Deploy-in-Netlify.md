@@ -45,7 +45,9 @@ If you start new games it will create a new record in the database. If you want 
 
 📘 **Command to execute**
 
-`SELECT key, text_value FROM battlestax.games;`
+```SQL
+SELECT key, text_value FROM battlestax.games;
+```
 
 You should have a result that looks like the following image. If you see the game you just created in this list you know your application is properly hooked up to your database via the document API.
 
