@@ -21,7 +21,7 @@ The REST API is `stateless`, and therefore helps functions scale horizontally. H
 ### ✅ Step 1a: Launch IDE
 ***IMPORTANT!** Don't forget to save when making code changes in your IDE or you might not get expected results.*
 
-To code during the workshop you can either use **your laptop** or the **Cloud-based IDE** [Gitpod](gitpod.io) with everything installed.
+To code during the workshop you can either use **your laptop** or the **Cloud-based IDE** Gitpod with everything installed.
 
 ### Choose **ONE** of the following (GitPod or Local):
 
