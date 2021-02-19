@@ -76,6 +76,6 @@ The status will change to `Active` when the database is ready, this will only ta
 
 <p align="center">
 <a href="../../battlestax/wiki/LAB4_Set-environment-variables-in-your-application">
- <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+LAB4&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+ <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+LAB4%3A+Set+vars+in+IDE&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
