@@ -11,17 +11,20 @@ In this step, we will:
 1. [Set environment variables in Netlify](#1-set-environment-variables-in-netlify)
 2. [Verify your environment variables](#2-verify-your-environment-variables)
 
-### ✅ Step 1: Set environment variables in Netlify
+## 1. Set environment variables in Netlify
 
-✔ Go back to **Netlify** and navigate to **`Site settings`** in the toolbar, then choose **`Build & deploy`** from the menu on the left.
+### ✅ Step 1a: Go back to **Netlify** and navigate to **`Site settings`** in the toolbar, then choose **`Build & deploy`** from the menu on the left.
 
 >![Netlify vars site settings](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-vars-site-settings.png?raw=true)
 
-✔ Scroll down to the **`Environment variables`** section and choose **`Edit variables`**.
+### ✅ Step 1b: Scroll down to the **`Environment`** section and choose **`Edit variables`**.
 
 >![Netlify vars build edit](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-vars-build-edit.png?raw=true)
 
-✔ Click `New variable` to add each key/value pair, one for each variable listed below.
+### ✅ Step 1c: Click `New variable` to add each key/value pair, one for each variable listed below.
+_Don't forget you already have all of the needed variables in your .env file._
+
+![Netlify new var](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-vars-new-variable.png?raw=true)
 
 `ASTRA_DB_USERNAME=battle_user`<br/>
 `ASTRA_DB_PASSWORD=battle_password1`<br/>
@@ -30,13 +33,14 @@ In this step, we will:
 `ASTRA_DB_REGION=[the value you retrieved above from YOUR database]`<br/>
 `GAMES_COLLECTION=games`
 
-### ✅ Step 2: Verify your environment variables
-
+## 2. Verify your environment variables
 You should now have something like:
 
-![Netlify vars build edit save](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-vars-build-edit-save.png?raw=true)
+![Netlify vars build edit save](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-vars-verify.png?raw=true)
 
-✔ Once complete click **`Save`** and you are good to go.
+### ✅ Step 2a: Once complete click **`Save`** and you are good to go.
+
+![Netlify save](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-vars-build-edit-save.png?raw=true)
 
 <p align="center">
 <a href="../../battlestax/wiki/LAB7_Implement-a-CRUD-Api-in-Astra">
