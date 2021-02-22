@@ -45,7 +45,7 @@ return {
 };
 ```
 
-All this should satisfy our second test ( we need to get valid game id)
+All this should satisfy our second test (i.e. we need to get valid game id)
 
 ### [🔝](#)
 
