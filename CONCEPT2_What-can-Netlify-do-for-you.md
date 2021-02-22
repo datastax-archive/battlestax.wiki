@@ -11,7 +11,7 @@ If you are already familiar with **Netlify Serverless functions** and just want 
 ---
 ## 1. Build, Package, deploy, host
 
-We already introduced you the features to Build, Package, deploy and  host before to deploy your empty application. Here the schema:
+We already introduced you the features to Build, Package, deploy and  host before to deploy your empty application. Here is the schema:
 
 - **✅ Configure builds** – Netlify can run your build command and deploy the result whenever you push to your Git repo. Get started with basic build settings, learn about managing build dependencies, and explore additional options available with file-based configuration.
 
