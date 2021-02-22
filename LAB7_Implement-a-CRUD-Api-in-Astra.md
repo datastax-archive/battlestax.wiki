@@ -113,7 +113,7 @@ The way we approach testing is by asking the question "What does our endpoint ne
 * It should not be able to make a game document if we don't give it a valid game id
 * If we get a 500 on error (something goes wrong), we should be informed
 
-We are provided with test cases `test/insertGame.test.js` that will check for these actions working in `functions/insertGame.js`. Notice that `insertGame` is required as a dependency in our test.js file.
+We are provided with test cases `test/insertGame.test.js` that will check for these actions working in `functions/insertGame.js`. Notice that `insertGame` is required as a dependency in our `test.js` file.
 
 We are going to use `faker.js`, a JavaScript library for generating mock data. This mock data is useful when building and testing our application. Hence, we should `require` the faker library.
 
