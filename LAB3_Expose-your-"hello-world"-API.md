@@ -14,6 +14,7 @@ The REST API is `stateless`, and therefore helps functions scale horizontally. H
 2. [Make a serverless endpoint using Netlify functions](#2-make-a-serverless-endpoint-using-netlify-functions)
 3. [Merge back to master](#3-merge-back-to-master)
 4. [Check your deployment in Netlify](#4-check-your-deployment-in-netlify)
+5. [Sum it all up](#4-sum-it-all-up)
 
 ---
 
