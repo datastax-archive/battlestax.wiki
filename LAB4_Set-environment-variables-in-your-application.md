@@ -22,7 +22,7 @@ First things first, we need to create the `.env` file in our application to stor
 
 _The following instructions are the same whether using GitPod or a local IDE._
 
-### ✅ Step 1a: Ensure that you are in the ??battlestax??? directory
+### ✅ Step 1a: Ensure that you are in the "battlestax" directory
 
 ### ✅ Step 1b: Copy the contents of the `.env.example` file into an `.env` file.
 The `.env` file allows us to customize our own environmental variables. We set our Astra credentials to env variables, which are outside of our program. 
