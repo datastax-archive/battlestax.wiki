@@ -10,27 +10,27 @@
 1. [Create your `BattleStax` repository](LAB1_Setup-and-deploy-your-first-app#1-create-your-battlestax-repository)
 2. [Setup `Netlify` account](LAB1_Setup-and-deploy-your-first-app#2-setup-netlify-account)
 
-📚 **[III - What can Netlify do for you](CONCEPT2_What-can-Netlify-do-for-you)**
+🛠️ **[III - Create your Astra instance](LAB2_Create-your-Astra-instance)**
+1. [Register and Sign In to Astra](LAB2_Create-your-Astra-instance#1-register-and-sign-in-to-astra)
+2. [Configure and create your database](LAB2_Create-your-Astra-instance#2-configure-and-create-your-database)
+3. [Activate Cassandra awesome](LAB2_Create-your-Astra-instance#3-activate-cassandra-awesome)
+
+📚 **[IV - What can Netlify do for you](CONCEPT2_What-can-Netlify-do-for-you)**
 1. [Build, Package, deploy, host](CONCEPT2_What-can-Netlify-do-for-you#1-build-package-deploy-host)
 2. [Advanced features](CONCEPT2_What-can-Netlify-do-for-you#2-advanced-features)
 3. [Netlify Functions](CONCEPT2_What-can-Netlify-do-for-you#3-netlify-functions)
 4. [Want to learn more](CONCEPT2_What-can-Netlify-do-for-you#4-want-to-learn-more-)
 
-🛠️ **[IV - Expose your "hello world" API](LAB2_Expose-your-%22hello-world%22-API)**
-1. [Setup your environment](LAB2_Expose-your-%22hello-world%22-API#1-setup-your-environment)
-2. [Make a serverless endpoint using Netlify functions](LAB2_Expose-your-%22hello-world%22-API#2-make-a-serverless-endpoint-using-netlify-functions)
-3. [Merge back to master](LAB2_Expose-your-%22hello-world%22-API#3-merge-back-to-master)
-4. [Check your deployment in Netlify](LAB2_Expose-your-%22hello-world%22-API#4-check-your-deployment-in-netlify)
+🛠️ **[V - Expose your "hello world" API](LAB3_Expose-your-%22hello-world%22-API)**
+1. [Setup your environment](LAB3_Expose-your-%22hello-world%22-API#1-setup-your-environment)
+2. [Make a serverless endpoint using Netlify functions](LAB3_Expose-your-%22hello-world%22-API#2-make-a-serverless-endpoint-using-netlify-functions)
+3. [Merge back to master](LAB3_Expose-your-%22hello-world%22-API#3-merge-back-to-master)
+4. [Check your deployment in Netlify](LAB3_Expose-your-%22hello-world%22-API#4-check-your-deployment-in-netlify)
 
-📚 **[V - What are DataStax Astra and Stargate](CONCEPT3_What-are-DataStax-Astra-and-Stargate)**
+📚 **[VI - What are DataStax Astra and Stargate](CONCEPT3_What-are-DataStax-Astra-and-Stargate)**
 1. [Introduction to Astra](CONCEPT3_What-are-DataStax-Astra-and-Stargate#1-introduction-to-astra)
 2. [Introduction to Stargate](CONCEPT3_What-are-DataStax-Astra-and-Stargate#2-introduction-to-stargate)
 3. [Want to know More](CONCEPT3_What-are-DataStax-Astra-and-Stargate#3-want-to-know-more-)
-
-🛠️ **[VI - Create your Astra instance](LAB3_Create-your-Astra-instance)**
-1. [Register and Sign In to Astra](LAB3_Create-your-Astra-instance#1-register-and-sign-in-to-astra)
-2. [Configure and create your database](LAB3_Create-your-Astra-instance#2-configure-and-create-your-database)
-3. [Activate Cassandra awesome](LAB3_Create-your-Astra-instance#3-activate-cassandra-awesome)
 
 🛠️ **[VII - Set environment variables in your application](LAB4_Set-environment-variables-in-your-application)**
 1. [Create and paste variables into an env file](LAB4_Set-environment-variables-in-your-application#1-create-and-paste-variables-into-an-env-file)
