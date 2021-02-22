@@ -227,6 +227,7 @@ This will launch the UI and run the `helloWorld` function in the background.
 ![helloWorld test js](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-helloworld-test-js.png?raw=true)
 
 Run the test to try it out:
+_**NOTE:** **Local** users may need to open another terminal to run the following test._
 
 #### 📘 Command to execute
 ```shell
