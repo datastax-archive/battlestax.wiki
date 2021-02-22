@@ -28,13 +28,13 @@ To know more about the **sites**, here is the [documentation](https://docs.netli
 
 ![.](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-pageview1.png)
 
-- **⚙️ Domains & HTTP** Register a new domain in the Netlify UI, or use a domain you already own, to assign a custom domain to your site. Either way, you can have Netlify handle DNS management for you. We provide free automatic HTTPS on all sites.
+- **⚙️ [Domains & HTTP](https://docs.netlify.com/domains-https/netlify-dns/)** - Register a new domain in the Netlify UI, or use a domain you already own, to assign a custom domain to your site. Either way, you can have Netlify handle DNS management for you. We provide free automatic HTTPS on all sites.
 
-- **⚙️ Forms:** You can use Netlify Forms without adding API calls or extra JavaScript on your site, configure extra spam prevention beyond our automatic spam filtering, and receive notifications about new submissions.
+- **⚙️ [Forms](https://docs.netlify.com/forms/setup/)** - You can use Netlify Forms without adding API calls or extra JavaScript on your site, configure extra spam prevention beyond our automatic spam filtering, and receive notifications about new submissions.
 
-- **⚙️ CLI** You can use Netlify's command line interface to deploy sites or configure continuous deployment. Netlify Dev brings the functionality of your Netlify production environment directly to your local machine.
+- **⚙️ [CLI](https://docs.netlify.com/cli/get-started/)** - You can use Netlify's command line interface to deploy sites or configure continuous deployment. Netlify Dev brings the functionality of your Netlify production environment directly to your local machine.
 
-- **⚙️ API** To get started with the Netlify API, learn how to authenticate and make a request. Then explore options for deploying via API and usage for some popular endpoints.
+- **⚙️ [API](https://docs.netlify.com/api/get-started/)** - To get started with the Netlify API, learn how to authenticate and make a request. Then explore options for deploying via API and usage for some popular endpoints.
 
 ## 3. Netlify Functions
 
