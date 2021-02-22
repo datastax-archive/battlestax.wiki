@@ -50,7 +50,7 @@ _Note: The cloud provider `GCP` is chosen by default when using the **FREE** tie
 
 _Note: We've given you all of the values you need with each instruction. While Astra allows you to fill in these fields with values of your own choosing, **please follow our reccomendations to make the rest of the exercises easier to follow. If you don't, you are on your own! :)**_
 
-✅ 4. **Fill in the database name** - `battlestax_db.`
+✅ 4. **Fill in the database name** - `battlestax_db`.
 
 ✅ 5. **Fill in the keyspace name** - `battlestax`. It's really important that you use the name battlestax here in order for all the exercises to work well. We realize you want to be creative, but please just roll with this one today.
 
