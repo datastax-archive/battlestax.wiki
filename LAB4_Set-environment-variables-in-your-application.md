@@ -4,7 +4,7 @@
 **Objectives**
 
 In this step, we will:
-- Configure a .env file with database environment variables 
+- Configure a `.env` file with database environment variables 
 
 **We will cover:**
 
