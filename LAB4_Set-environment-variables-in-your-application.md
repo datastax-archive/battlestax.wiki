@@ -22,53 +22,27 @@ First things first, we need to create the `.env` file in our application to stor
 
 _The following instructions are the same whether using GitPod or a local IDE._
 
-### ✅ Step 1a: Ensure that you are in the "battlestax" directory
-
-### ✅ Step 1b: Copy the contents of the `.env.example` file into an `.env` file.
-The `.env` file allows us to customize our own environmental variables. We set our Astra credentials to env variables, which are outside of our program. 
-
-📘 **Command to execute**
-
-```shell
-cat .env.example > .env
-```
-
-### ✅ Step 1c: Go back to the [**Astra** UI](https://astra.datastax.com) and click the **`CONNECT`** button above the display of the database you just created.
+### ✅ Step 1a: Go back to the [**Astra** UI](https://astra.datastax.com) and click the **`CONNECT`** button above the display of the database you just created.
 This will bring you to the `Connect` page.
-
-
 
 ![Database connect](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/astra-database-click-connect.png?raw=true)
 
-### ✅ Step 1d: Click the clipboard button to the far right to copy all of your environment variables to the copy buffer.
+### ✅ Step 1b: Click the clipboard button to the far right to copy all of your environment variables to the copy buffer.
 The `Document API` option should already be chosen by default. Notice the copy widget on the right of the UI.
 
 ![Document API](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/astra-document-api-variables.png?raw=true)
 
-### ✅ Step 1e: Open the .env file you created a moment ago.
-_You can simply double click the .env file to open and edit it in the GitPod IDE._
+### ✅ Step 1c: Ensure that you are in the "battlestax" directory wherever you are editing code **local** or **gitpod** and execute the following command to add your database environment variables to your code project.
 
-![Gitpod paste to env](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-paste-to-env.png?raw=true)
+#### 📘 Command to execute
+```shell
+/workspace/battlestax/env.sh
+```
 
-### ✅ Step 1f: When you open the .env file notice the `GAMES_COLLECTION=games` variable. Don't overwrite this. We'll need it here in a moment.
-
-### ✅ Step 1h: Now paste in the values you copied from Astra.
-
-### ✅ Step 1i: Ensure to delete the word **"export"** from each line as we don't need those inside our .env file.
-
-_It should look something like this_
-
-![Gitpod paste to env with games](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-paste-to-env-with-games.png?raw=true)
-
-_After deleting "export" from each line, then this_
+### ✅ Step 1d: Follow the prompts to paste your copied variables and enter your password.
+When completed, your .env file should look something like this:
 
 ![Gitpod paste to env end result](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-paste-to-env-end-result.png?raw=true)
-
-### ✅ Step 1j: Finally, update the **`ASTRA_DB_PASSWORD`** value `<database_password>` with the password you used for your database.
-
-### ✅ Step 1k: Save your changes.
-When completed, your .env file should look something like this:
-![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-env.png?raw=true)
 
 #### Now you are set to run your application locally against your Astra database. We'll test all of that in an upcoming section. For now, let's move to the next section.
 
