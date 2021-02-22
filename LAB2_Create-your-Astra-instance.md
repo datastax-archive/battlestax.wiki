@@ -1,4 +1,5 @@
 # ⚒️ Create your Astra instance
+### Exercise time: _~10 minutes_
 
 **Objectives**
 
