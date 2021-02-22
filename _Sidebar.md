@@ -26,6 +26,7 @@
 2. [Make a serverless endpoint using Netlify functions](LAB3_Expose-your-%22hello-world%22-API#2-make-a-serverless-endpoint-using-netlify-functions)
 3. [Merge back to master](LAB3_Expose-your-%22hello-world%22-API#3-merge-back-to-master)
 4. [Check your deployment in Netlify](LAB3_Expose-your-%22hello-world%22-API#4-check-your-deployment-in-netlify)
+5. [Sum it all up](LAB3_Expose-your-%22hello-world%22-API#5-sum-it-all-up)
 
 📚 **[VI - What are DataStax Astra and Stargate](CONCEPT3_What-are-DataStax-Astra-and-Stargate)**
 1. [Introduction to Astra](CONCEPT3_What-are-DataStax-Astra-and-Stargate#1-introduction-to-astra)
