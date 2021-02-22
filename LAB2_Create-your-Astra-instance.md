@@ -75,7 +75,7 @@ The status will change to `Active` when the database is ready, this will only ta
 #### Awesome! While you are waiting for your database to startup feel free to move to the next section.
 
 <p align="center">
-<a href="../../battlestax/wiki/LAB4_Set-environment-variables-in-your-application">
- <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+LAB4%3A+Set+vars+in+IDE&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+<a href="../../battlestax/wiki/CONCEPT2_What-can-Netlify-do-for-you">
+ <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+Netlify&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
