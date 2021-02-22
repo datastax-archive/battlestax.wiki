@@ -9,6 +9,7 @@
 **🛠️ [II - Setup and deploy your first app](LAB1_Setup-and-deploy-your-first-app)**
 1. [Create your `BattleStax` repository](LAB1_Setup-and-deploy-your-first-app#1-create-your-battlestax-repository)
 2. [Setup `Netlify` account](LAB1_Setup-and-deploy-your-first-app#2-setup-netlify-account)
+3. [Summary](LAB1_Setup-and-deploy-your-first-app#3-summary)
 
 🛠️ **[III - Create your Astra instance](LAB2_Create-your-Astra-instance)**
 1. [Register and Sign In to Astra](LAB2_Create-your-Astra-instance#1-register-and-sign-in-to-astra)
