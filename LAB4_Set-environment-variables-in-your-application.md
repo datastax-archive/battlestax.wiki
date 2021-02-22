@@ -18,7 +18,7 @@ Why are we doing this, you might ask? Because as part of our **CI/CD** pipeline 
 
 We set these all **ONE** time and that's it, you are ready to go. With that, let's do it.
 
-First things first, we need to create the .env file in our application to store our database information.
+First things first, we need to create the `.env` file in our application to store our database information.
 
 _The following instructions are the same whether using GitPod or a local IDE._
 
