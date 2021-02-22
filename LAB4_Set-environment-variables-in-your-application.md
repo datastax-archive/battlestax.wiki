@@ -32,7 +32,7 @@ The `Document API` option should already be chosen by default. Notice the copy w
 
 ![Document API](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/astra-document-api-variables.png?raw=true)
 
-### ✅ Step 1c: Ensure that you are in the "battlestax" directory wherever you are editing code **local** or **gitpod** and execute the following command to add your database environment variables to your code project.
+### ✅ Step 1c: Ensure that you are in the "battlestax" directory wherever you are editing code (local or gitpod) and execute the following command to add your database environment variables to your code project.
 
 #### 📘 Command to execute
 ```shell
