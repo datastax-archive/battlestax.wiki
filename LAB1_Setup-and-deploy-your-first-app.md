@@ -94,7 +94,7 @@ _The org **"SonicDMG"** you see there is just the example I used from my persona
 
 At this point, by creating a new site from **GitHub** in **Netlify** anytime you commit to master your site will automatically be deployed with a **CI/CD** pipeline. No servers needed. This is seriously powerful stuff and really gets at the core of what we're all good at, coding. 
 
-#### As we move on we'll dive deeper into what this all means and how it's hooked up. Click on the button below to learn more about Netlify.
+#### As we move on we'll dive deeper into what this all means and how it's hooked up. Click on the button below to create your database.
 
 <p align="center">
 <a href="../../battlestax/wiki/LAB2_Create-your-Astra-instance">
