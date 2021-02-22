@@ -26,6 +26,7 @@ In this step, we'll use the **same exact** environment variables we just set in 
 ✅ 2. Choose **`Secrets`** from the menu on the left.
 
 ✅ 3. Finally click the **`New repository secret`** button on the top right of the page for each of the variables we used earlier.
+_You will need to add each variable one by one._
 
 ![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/setup-github-1.png?raw=true)
 
