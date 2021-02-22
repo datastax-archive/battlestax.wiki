@@ -1,4 +1,5 @@
 # ⚒️ Set environment variables in Netlify
+### Exercise time: _~5 minutes_
 
 **Objectives**
 
