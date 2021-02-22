@@ -45,6 +45,7 @@
 🛠️ **[IX - Set environment variables in Netlify](LAB6_Set-environment-variables-in-Netlify)**
 1. [Set environment variables in Netlify](LAB6_Set-environment-variables-in-Netlify#1-set-environment-variables-in-netlify)
 2. [Verify your environment variables](LAB6_Set-environment-variables-in-Netlify#2-verify-your-environment-variables)
+3. [Summary](LAB6_Set-environment-variables-in-Netlify#3-summary)
 
 🛠️ **[X - Implement a CRUD Api in Astra](LAB7_Implement-a-CRUD-Api-in-Astra)**
 1. [Creating the `insertGame` Netlify endpoint](LAB7_Implement-a-CRUD-Api-in-Astra#1-creating-the-insertgame-netlify-endpoint)
