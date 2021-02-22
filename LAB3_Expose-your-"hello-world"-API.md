@@ -155,6 +155,8 @@ exports.handler = async (event, context) => {
 ### ✅ Step 2b: Test the REST API with a browser
 Now that our code is ready it's time to run the application and access our "helloWorld" endpoint.
 
+**NOTE:** BattleStax uses both ports **3000** and **8888**. If you are running this **locally on your machine**, you might want to kill anything using the ports before starting the application. **GitPod** users should not have any conflicts.
+
 #### 📘 Command to execute
 ```shell
 npm run dev
@@ -222,15 +224,7 @@ This will launch the UI and run the `helloWorld` function in the background.
 
 ### There is no need to copy this code, it is already implemented for you
 
-```javascript
-const helloWorld = require("../functions/helloWorld");
-
-it("should return a JSON response", async () => {
-  const response = await helloWorld.handler();
-  const responseJson = JSON.parse(response.body);
-  expect(responseJson.hello).toBe("world");
-});
-```
+![helloWorld test js](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-helloworld-test-js.png?raw=true)
 
 Run the test to try it out:
 
