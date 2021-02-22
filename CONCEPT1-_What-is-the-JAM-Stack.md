@@ -1,7 +1,7 @@
 # 📚 What is the JAM Stack
 
 
-If you are already familiar with **JAMStack** and just want to move on to the first exercise go to the next section => ⚒️ [Setup and deploy your first app](./README_step00.md). Otherwise, read on.
+If you are already familiar with **JAMStack** and just want to move on to the first exercise go to the next section => ⚒️ [Setup and deploy your first app](LAB1_Setup-and-deploy-your-first-app). Otherwise, read on.
 
 **We will cover:**
 
