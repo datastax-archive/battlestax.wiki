@@ -34,7 +34,7 @@ DataStax Astra, built on the best distribution of Apache Cassandra™, provides 
 - Do you like learning query languages (CQL, N1QL, GQL, cypher, gremlin….) No. Save my JSON, give it to me back when I need it
 ORM / Spring Data are so popular nowadays
 - Do you care about how your data is stored ?
-Physical data model part of the interface…yike
+Physical data model part of the interface…yikes.
 Create structures based on queries
 - Do you like installing and running Databases locally
 especially distributed databases
