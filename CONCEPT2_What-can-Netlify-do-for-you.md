@@ -1,6 +1,6 @@
 # 📚 What can Netlify do for you
 
-If you are already familiar with **Netlify Serverless functions** and just want to move on to the next exercise go to section =>  ⚒️ [Expose your "hello world" API ](LAB2_Expose-your-%22hello-world%22-API). Otherwise, read on.
+If you are already familiar with **Netlify Serverless functions** and just want to move on to the next exercise go to section =>  ⚒️ [Expose your "hello world" API ](LAB3_Expose-your-%22hello-world%22-API). Otherwise, read on.
 
 **We will cover:**
 1. [Build, Package, deploy, host](#1-build-package-deploy-host)
