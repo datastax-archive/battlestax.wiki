@@ -1,4 +1,5 @@
-# ⚒️ Expose your "hello world" API 
+# ⚒️ Expose your "hello world" API
+### Exercise time: _~20 minutes_
 
 ### Objectives
 
