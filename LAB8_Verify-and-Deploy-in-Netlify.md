@@ -1,4 +1,5 @@
 # ⚒️ Verify and Deploy in Netlify
+### Exercise time: _~10 minutes_
 
 **Objectives**
 
