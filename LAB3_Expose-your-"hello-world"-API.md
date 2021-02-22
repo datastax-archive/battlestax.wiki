@@ -313,6 +313,9 @@ Now that we've sucessfully deployed your **helloWorld** serverless function simp
 #### 📗 Expected output
 >![Netlify functions output](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-functions-helloWorld-output.png?raw=true)
 
+### [🔝](#%EF%B8%8F-table-of-contents)
+## 5. Sum it all up
+
 Ok, that was arguably a lot of stuff, but we wanted to break down the process at least once. It might feel like a lot of steps on the first couple runs, but as you get used to it the flow becomes quite natural.
 
 * make changes to your branch
