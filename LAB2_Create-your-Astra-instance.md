@@ -32,18 +32,20 @@ You can use your `Github`, `Google` accounts or register with an `email`.
 Make sure to chose a password with minimum 8 characters, containing upper and lowercase letters, at least one number and special character
 - [Registration Page](https://dtsx.io/workshop)
 
-![Registration Image](https://github.com/datastaxdevs/shared-assets/blob/master/astra/login-1000.png?raw=true)
+![Registration Image](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/login-1000.png?raw=true)
 
 - [Authentication Page](https://dtsx.io/workshop)
 
-![Login Image](https://github.com/datastaxdevs/shared-assets/blob/master/astra/signin-raw.png?raw=true)
+![Login Image](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/signin-raw.png?raw=true)
 
 ### 2. Configure and create your database
-✅ 1. **Select the Serverless free tier**: 5GB storage, no obligation
+✅ 1. **Select the free tier**: 5GB storage, no obligation
 
-✅ 2. **Select the region**: This is the region where your database will reside physically (choose one close to you or your users). For people in EMEA please use `europe-west1` idea here is to reduce latency.
+✅ 2. **Select a cloud provider:** The free tier only allows GCP, other tiers will allow the other vendors.
 
-✅ 3. **Click `Configure Database`**
+✅ 3. **Select the region**: This is the region where your database will reside physically (choose one close to you or your users). For people in EMEA please use `europe-west1` idea here is to reduce latency.
+
+✅ 4. **Click `Configure Database`**
 
 _Note: The cloud provider `GCP` is chosen by default when using the **FREE** tier. Paid tiers allow provider choice._
 
@@ -51,15 +53,15 @@ _Note: The cloud provider `GCP` is chosen by default when using the **FREE** tie
 
 _Note: We've given you all of the values you need with each instruction. While Astra allows you to fill in these fields with values of your own choosing, **please follow our reccomendations to make the rest of the exercises easier to follow. If you don't, you are on your own! :)**_
 
-✅ 4. **Fill in the database name** - `battlestax_db`.
+✅ 5. **Fill in the database name** - `battlestax_db`.
 
-✅ 5. **Fill in the keyspace name** - `battlestax`. It's really important that you use the name battlestax here in order for all the exercises to work well. We realize you want to be creative, but please just roll with this one today.
+✅ 6. **Fill in the keyspace name** - `battlestax`. It's really important that you use the name battlestax here in order for all the exercises to work well. We realize you want to be creative, but please just roll with this one today.
 
-✅ 6. **Fill in the Database User name** - `battle_user`. Note the user name is case-sensitive. Please use the case we suggest here.
+✅ 7. **Fill in the Database User name** - `battle_user`. Note the user name is case-sensitive. Please use the case we suggest here.
 
-✅ 7. **Fill in the password** - `battle_password1`. Fill in both the password and the confirmation fields. Note that the password is also case-sensitive. Please use the case we suggest here.
+✅ 8. **Fill in the password** - `battle_password1`. Fill in both the password and the confirmation fields. Note that the password is also case-sensitive. Please use the case we suggest here.
 
-✅ 8. **Create the database**. Review all the fields to make sure they are as shown, and click the **`Create Database`** button.
+✅ 9. **Create the database**. Review all the fields to make sure they are as shown, and click the **`Create Database`** button.
 
 ![my-pic](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/astra-create-and-configure-annotated.png?raw=true)
 
