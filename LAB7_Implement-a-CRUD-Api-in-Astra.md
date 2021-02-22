@@ -17,12 +17,15 @@ In this step, we will:
 
 ## 1. Creating the `insertGame` Netlify endpoint
 
-Now that we have **ALLLLL** of our environment vars set and our game document store, let's start building our basic `insertGame` serverless function, in the `function/insertGame.js` file. 
+Now that we have **ALLLLL** of our environment vars set and our game document store, let's start building our basic `insertGame` serverless function, in the **`function/insertGame.js`** file. 
 
 First, we need to declare `gameId` and `gamePayload` variables. We know each game is associated with it's own unique game id, and during game play we can anticipate getting a payload from the user.
 
 From **Netlify**, you get your `gameId` parameter from the path of the incoming REST call, and parse our event body that is associated with it as the `gamePayload`.
 By default, Netlify puts your function at the path `/.netlify/function/insertGame`.
+
+### ✅ Step 1a: Edit `function/insertGame.js` in your IDE
+In the following sections you will be given code to copy into the stubbed out **`insertGame.js`** file.
 
 📘 **Code to copy**
 
@@ -50,10 +53,11 @@ All this should satisfy our second test (i.e. we need to get valid game id)
 ### [🔝](#)
 
 ## 2. Connect to Astra
-
 The next thing we need to do is to connect to our Astra database. We are first going to import the JavaScript SDK library (`astrajs`) to create our Astra Client. We are going to give the Astra client our environment variable credentials to connect to the database, and create a document to store information about our game.
 
 Go [HERE](https://www.npmjs.com/package/@astrajs/collections) for more information on the on the JavaScript SDK library.
+
+### ✅ Step 2a: Edit `function/insertGame.js` in your IDE
 
 📘 **Code to copy**
 
@@ -76,8 +80,9 @@ _These variables should look really familiar. They are the same exact environmen
 ### [🔝](#)
 
 ## 3. Hook it all together
-
 Finally, we are going to try to take all our configuration infomation stored in `gamesCollection` and provision a new game from it. If it works, we get back a HTTP status code of `200`. If it fails, we will get back a `500`. This should statify both test 1 and test 2.
+
+### ✅ Step 3a: Edit `function/insertGame.js` in your IDE
 
 📘 **Code to copy**
 
