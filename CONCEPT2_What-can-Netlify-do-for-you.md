@@ -1,5 +1,5 @@
 # 📚 What can Netlify do for you
-### Reading time: _~12 minutes_
+### Reading time: _~10 minutes_
 
 If you are already familiar with **Netlify Serverless functions** and just want to move on to the next exercise go to section =>  ⚒️ [Expose your "hello world" API ](LAB3_Expose-your-%22hello-world%22-API). Otherwise, read on.
 
