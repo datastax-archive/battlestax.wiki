@@ -1,5 +1,5 @@
 # ⚒️ Set secrets in GitHub for CI/CD
-### Exercise time: _~5 minutes_
+### Exercise time: _~8 minutes_
 
 **Objectives**
 
