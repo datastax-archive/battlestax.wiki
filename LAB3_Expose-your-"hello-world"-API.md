@@ -34,16 +34,29 @@ To code during the workshop you can either use **your laptop** or the **Cloud-ba
     <p><i>Here we explain the Gitpod way</i></p>
   </summary>
 
-  > ✔ Gitpod is a cloud based IDE based on **Eclipse Theia** very similar to VSCode. You need to authenticate with your **Github** account and GitPod will initialize your workspace, building the solution. To initialize your environment click on the **`Gitpod`** button in the top right hand corner of your new repository.
+  > Gitpod is a cloud based IDE based on **Eclipse Theia** very similar to VSCode. You need to authenticate with your **Github** account and GitPod will initialize your workspace, building the solution. To initialize your environment follow the instructions below.
   > 
-  > ![Open in Gitpod](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-button-click.png?raw=true)
+  > ✔ Open a new tab in your browser and paste in the following partial URL. Do not submit the page just yet.
+  > #### 📘 URL to copy
+  > ```shell
+  > gitpod.io/#
+  > ```
+  >
+  > ![Paste in Gitpod url](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-paste-in-gitpod-url.png?raw=true)
   > 
-  > ✔ At initialization **Gitpod** will download dependencies automatically (the `node_modules` folder should already be there).
+  > ✔ Now, go to **YOUR** battlestax repository and copy its URL.
   > 
-  > Target urls are dynamic and look like `https://<your_uid>.<your_region>.gitpod.io/#/workspace/battlestax`
-  > 
-  > ![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-welcome.png?raw=true)
-
+  > ![Copy your repo](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-nav-to-your-repo.png?raw=true)
+  >
+  > ✔ Finally, paste your repo URL at the end of the gitpod URL combining the two and hit `enter` to submit the page.
+  >
+  > ![Gitpod full url](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-full-url.png?raw=true)
+  >
+  > Once started your page should look something like this.
+  >
+  > ![Gitpod full url](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-launch.png?raw=true)
+  >
+  > _Notice the blue cube. You may also see some messages about downloading images. It might take a minute for the environment to startup, but if you are seeing this you should be good to go. Move on to the next step._
 </details>
 
 #### OR
