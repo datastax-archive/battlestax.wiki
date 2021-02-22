@@ -1,4 +1,5 @@
 # ⚒️ Set environment variables in your application
+### Exercise time: _~5 minutes_
 
 **Objectives**
 
