@@ -86,7 +86,7 @@ To code during the workshop you can either use **your laptop** or the **Cloud-ba
 
 ---
 ### ✅ Step 1b: Check your git remote
-First things, first. Let's ensure you are working out of the correct repository using `git remote -v`. 
+First things first. Let's ensure you are working out of the correct repository using `git remote -v`. 
 
 #### 📘 Command to execute
 ```shell
