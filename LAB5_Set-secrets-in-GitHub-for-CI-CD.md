@@ -60,7 +60,7 @@ Take note of the highlighted sections.
 
 Most of the variables and unit test references should look a little familiar at this point. This is the configuration that is hooking up your CI/CD pipeline to your actual code. 
 
-Now, take a look at the package.json from the project. Again, note the highlighted sections.
+Now, take a look at the `package.json` from the project. Again, note the highlighted sections.
 
 ![Github workflow package json](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/github-workflows-package-json.png?raw=true)
 
