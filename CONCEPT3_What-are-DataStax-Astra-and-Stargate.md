@@ -1,4 +1,5 @@
 # 📚 What are DataStax Astra and Stargate
+### Reading time: _~5 minutes_
 
 If you are already familiar with **DataStax Astra and Stargate** and just want to move on to the next exercise go to
 **next section** => [Set environment variables in your application](LAB4_Set-environment-variables-in-your-application). Otherwise, read on.
