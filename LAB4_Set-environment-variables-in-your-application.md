@@ -33,8 +33,10 @@ The `.env` file allows us to customize our own environmental variables. We set o
 cat .env.example > .env
 ```
 
-### ✅ Step 1c: Go back to the **Astra** UI and click the **`CONNECT`** button above the display of the database you just created.
+### ✅ Step 1c: Go back to the [**Astra** UI](https://astra.datastax.com) and click the **`CONNECT`** button above the display of the database you just created.
 This will bring you to the `Connect` page.
+
+
 
 ![Database connect](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/astra-database-click-connect.png?raw=true)
 
