@@ -40,7 +40,7 @@ To know more about the **sites**, here is the [documentation](https://docs.netli
 
 > *Source [Netlify Documentation](https://docs.netlify.com/functions/overview/#manage-your-serverless-functions)*
 
-Netlify lets you deploy serverless Lambda functions without an AWS account, and with function management handled directly within Netlify. Your serverless functions are version-controlled, built, and deployed along with the rest of your Netlify site, and we will automatically handle service discovery through our built-in API gateway. This eliminates overhead and brings the power of Deploy Previews and rollbacks to your serverless functions.
+Netlify lets you deploy [serverless Lambda functions](https://docs.netlify.com/functions/overview/) without an AWS account, and with function management handled directly within Netlify. Your serverless functions are version-controlled, built, and deployed along with the rest of your Netlify site, and we will automatically handle service discovery through our built-in API gateway. This eliminates overhead and brings the power of Deploy Previews and rollbacks to your serverless functions.
 
 **Why this is cool ?**
 
