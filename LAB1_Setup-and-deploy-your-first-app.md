@@ -9,6 +9,7 @@ We're going to start with just the basics and then build up our capabilities fro
 
 1. [Create your `BattleStax` repository](#1-create-your-battlestax-repository)
 2. [Setup `Netlify` account](#2-setup-netlify-account)
+2. [Summary](#3-summary)
 
 ![Template CTRL click](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/architecture2.png?raw=true)
 
@@ -76,13 +77,13 @@ _The org **"SonicDMG"** you see there is just the example I used from my persona
 
 >![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-createsite-3.png?raw=true)
 
-✔ Use all of the defaults for `Basic Build Settings`
+✔ Use all of the defaults for `Basic Build Settings` and click **`Deploy Site`**.
 
 >![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-createsite-4.png?raw=true)
 
 **✅ Step 2c. Deploy your site**
 
-✔ Click **`Deploy Site`** and once deployed copy the domain name of your new site from **Netlify**.
+✔ Once deployed copy the domain name of your new site from **Netlify**.
 
 >![Netlify URL Example](https://raw.githubusercontent.com/kidrecursive/battlestax-tutorial/step-1/tutorial/netlify_url.png)
 
@@ -92,6 +93,7 @@ _The org **"SonicDMG"** you see there is just the example I used from my persona
 
 ### [🔝](#%EF%B8%8F-table-of-contents)
 
+## 3. Summary
 At this point, by creating a new site from **GitHub** in **Netlify** anytime you commit to master your site will automatically be deployed with a **CI/CD** pipeline. No servers needed. This is seriously powerful stuff and really gets at the core of what we're all good at, coding. 
 
 #### As we move on we'll dive deeper into what this all means and how it's hooked up. Click on the button below to create your database.
