@@ -1,4 +1,5 @@
 # ⚒️ Implement a CRUD Api in Astra
+### Exercise time: _~15 minutes_
 
 **Objectives**
 
