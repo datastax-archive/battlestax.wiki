@@ -96,7 +96,7 @@ At this point, by creating a new site from **GitHub** in **Netlify** anytime you
 #### As we move on we'll dive deeper into what this all means and how it's hooked up. Click on the button below to learn more about Netlify.
 
 <p align="center">
-<a href="../../battlestax/wiki/CONCEPT2_What-can-Netlify-do-for-you">
- <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+Netlify&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+<a href="../../battlestax/wiki/LAB2_Create-your-Astra-instance">
+ <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+LAB2%3A+Create+your+Astra+instance&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
