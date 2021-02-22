@@ -1,4 +1,5 @@
 # ⚒️ Setup and deploy your first app
+### Exercise time: _~15 minutes_
 
 Once you get your tools and environment setup you'll be good to go, not just for this workshop, but for your own **JAMStack** applications moving forward. Just repeat the process for your own application repositories.
 
