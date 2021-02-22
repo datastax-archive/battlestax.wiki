@@ -14,7 +14,7 @@ The REST API is `stateless`, and therefore helps functions scale horizontally. H
 2. [Make a serverless endpoint using Netlify functions](#2-make-a-serverless-endpoint-using-netlify-functions)
 3. [Merge back to master](#3-merge-back-to-master)
 4. [Check your deployment in Netlify](#4-check-your-deployment-in-netlify)
-5. [Sum it all up](#5-sum-it-all-up)
+5. [Summary](#5-summary)
 
 ---
 
@@ -244,6 +244,8 @@ $(npm bin)/jest test/helloWorld.test.js --coverage --setupFiles dotenv/config --
 ### ✅ Step 3a. Commit changes back to GitHub
 Now that we've updated our code we need to push these changes back to master and kick off an automated deploy in Netlify. We'll do this by committing our changes locally, pushing them up to our repository, then creating a pull request to merge them back to master.
 
+_Ensure you are executing commands from the `battlestax` directory._
+
 #### 📘 Commands to execute
 ```shell
 git add functions/helloWorld.js test/helloWorld.test.js
@@ -289,7 +291,7 @@ At this point you should see that your pull request kicked off a **Deploy Previe
 ✔️ Browsing `Netlify`, navigate to **`Deploys`**, and see the CI/CD process rolling with our deployments
 >![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/setup-github-10.png?raw=true)
 
-Click on any items in the deploy list to see logs and other useful information about your deployments
+_Feel free to click on any items in the deploy list to see logs and other useful information about your deployments._
 >![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/setup-github-11.png?raw=true)
 
 Once completed **Netlify** will automatically push the confirmed changes into production. No need to manually deploy anything separately, just push into your repo and production happens.
@@ -297,9 +299,11 @@ Once completed **Netlify** will automatically push the confirmed changes into pr
 Finally, you can check that your new `helloWorld` function is deployed and accessible from production.
 
 ### ✅ Step 4b. Confirm your serverless helloWorld endpoint on the internetz
-Now that we've sucessfully deployed your **helloWorld** serverless function simply by merging back to **master** in GitHub, we should check that it's actually there and working.
+Now that we've successfully deployed your **helloWorld** serverless function simply by merging back to **master** in GitHub, we should check that it's actually there and working.
 
 ✔️ In **`Netlify`**, navigate to **`Functions`** in the toolbar, then click the **`helloWorld`** function in the list.
+
+_You may need to use your browser `back` button if you checked out some logs from the previous step._
 >![Netlify functions](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-functions-helloWorld.png?raw=true)
 
 ✔️ Copy the function endpoint from the browser window and paste into a new tab.
@@ -310,7 +314,7 @@ Now that we've sucessfully deployed your **helloWorld** serverless function simp
 >![Netlify functions output](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-functions-helloWorld-output.png?raw=true)
 
 ### [🔝](#%EF%B8%8F-table-of-contents)
-## 5. Sum it all up
+## 5. Summary
 
 Ok, that was arguably a lot of stuff, but we wanted to break down the process at least once. It might feel like a lot of steps on the first couple runs, but as you get used to it the flow becomes quite natural.
 
