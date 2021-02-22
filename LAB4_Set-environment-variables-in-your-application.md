@@ -68,7 +68,7 @@ _After deleting "export" from each line, then this_
 When completed, your .env file should look something like this:
 ![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-env.png?raw=true)
 
-#### Now you are set to run your application locally against your Astra serverless database. We'll test all of that in an upcoming section. For now, let's move to the next section.
+#### Now you are set to run your application locally against your Astra database. We'll test all of that in an upcoming section. For now, let's move to the next section.
 
 <p align="center">
 <a href="../../battlestax/wiki/LAB5_Set-secrets-in-GitHub-for-CI-CD">
