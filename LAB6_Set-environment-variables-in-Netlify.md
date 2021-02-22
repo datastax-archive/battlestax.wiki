@@ -10,6 +10,7 @@ In this step, we will:
 
 1. [Set environment variables in Netlify](#1-set-environment-variables-in-netlify)
 2. [Verify your environment variables](#2-verify-your-environment-variables)
+3. [Summary](#3-summary)
 
 ## 1. Set environment variables in Netlify
 
@@ -41,6 +42,9 @@ You should now have something like:
 ### ✅ Step 2a: Once complete click **`Save`** and you are good to go.
 
 ![Netlify save](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-vars-build-edit-save.png?raw=true)
+
+## 3. Summary
+At this point, you have everything hooked up and ready to go. Your code's .env file, GitHub CI/CD actions, and now your Netlify integration. Now we are ready to start editing our application code to make things happen. From here on out as you make changes to master the whole pipeline will automatically kick in, test your app, and deploy if successful.
 
 <p align="center">
 <a href="../../battlestax/wiki/LAB7_Implement-a-CRUD-Api-in-Astra">
