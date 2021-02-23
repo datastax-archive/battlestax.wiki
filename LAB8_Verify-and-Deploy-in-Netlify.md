@@ -35,7 +35,7 @@ git push
 
 ✔️  Once you've completed the **`push`** command above go back to **YOUR** battlestax repository in **Github** and create a Pull Request to merge the changes into master. Use the same exact process we used in LAB2 to do this.
 
-✔️  Ensure to let all of your functional and units tests complete before you merge.
+#### ✔️  Ensure to let all of your functional and units tests complete before you merge.
 
 _If you need a refresher go [HERE](LAB2_Expose-your-%22hello-world%22-API#-step-3b-create-a-github-pull-request-for-your-helloworld-changes) and then come back here to finish your deployment._
 
