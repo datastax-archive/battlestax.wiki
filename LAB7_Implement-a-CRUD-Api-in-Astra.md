@@ -55,7 +55,7 @@ All this should satisfy our second test (i.e. we need to get valid game id)
 ## 2. Connect to Astra
 The next thing we need to do is to connect to our Astra database. We are first going to import the JavaScript SDK library (`astrajs`) to create our Astra Client. We are going to give the Astra client our environment variable credentials to connect to the database, and create a document to store information about our game.
 
-Go [HERE](https://www.npmjs.com/package/@astrajs/collections) for more information on the on the JavaScript SDK library.
+Go [HERE](https://docs.astra.datastax.com/docs/astra-collection-client) for more information on the JavaScript SDK library.
 
 ### ✅ Step 2a: Edit `function/insertGame.js` in your IDE
 
