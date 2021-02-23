@@ -10,6 +10,7 @@ In this step, we will:
 1. [Merge back to master](#1-merge-back-to-master)
 2. [Verify your deployment in Netlify](#2-verify-your-deployment-in-netlify)
 3. [Feel the enormity of your accomplishment](#3-feel-the-enormity-of-your-accomplishment)
+4. [Super secret full game option](#4-super-secret-full-game-option)
 
 ## 1. Merge back to master
 Now it's time to merge ALL of the changes from the last 3 sections back to master.  This will kick off an automated deploy to Netlify and get our changes ready for production.
@@ -89,6 +90,40 @@ If you got to this point you have now...
 ### Now go take this knowledge and go create the next disruptive application.
 
 ### And don't forget to check out our extra resources using the button below.
+
+## 4. Super secret full game option
+Wait! I thought you said we were done!? Well, you are, but if you want to take things one step further click the drop down below.
+
+<details>
+  <summary>
+    <strong>Secret "full game" option</strong>
+  </summary>
+
+At this point you have a partially working app. It demonstrates what is needed for our purposes here, but if you want the absolutely completed application then you need to do the following. _Be advised, executing these commands will essentially overwrite everything in the `master` branch._
+
+✔️  Ensure you are in the **`battlestax`** directory.
+
+📘 **Commands to execute**
+
+```shell
+git checkout full-game
+```
+
+```shell
+git push -f origin full-game:master
+```
+
+Once completed this will cause an automatic production deployment from master. Again, Netlify is configured to react to any changes to master by default. Since we pushed right to master and skipped using a PR our changes will go right to production.
+
+✔️  Once the deployment is complete, navigate back to **`Deploys`** in Netlify and launch your site URL. 
+
+✔️  From there, append "/lobby" to the end of your URL. It will look something like "https://cranky-blackwell-45ee9c.netlify.app/lobby".
+
+✔️  Finally, you can start a game by clicking the **`START NEW GAME`** button and having your friends join by going to the same URL sans "/lobby". Add a name and the game code generated when you started the game.
+
+Have fun :)
+</details>
+
 <p align="center">
 <a href="../../battlestax/wiki/Resources">
  <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+Resources&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
