@@ -19,7 +19,7 @@ Every application should have a CI/CD *(**C**ontinuous **I**ntegration, **C**ont
 After each commit a workflow is initialized to **BUILD** your project, **EXECUTE** tests and **DEPLOY** to **Netlify**.  The good thing is many **CI/CD** tools are provided right within **GitHub**. Adding this capability just takes a couple steps.
 
 ### ✅ Step 1a: Create a secret for each environment variable set in the `.env` file
-In this step, we'll use the **same exact** environment variables we just set in our applications's `.env` file and copy each as a separate secret in GitHub. You can open up your .env file in an editor and copy the values exactly as you see them.
+In this step, we'll use the **same exact** environment variables we just set in our applications's `.env` file and copy each as a separate secret in GitHub. You can open up your `.env` file in an editor and copy the values exactly as you see them.
 
 ✅ 1. Within **YOUR** Battlestax repository in **GitHub** click on **`Settings`** in the top toolbar.
 
