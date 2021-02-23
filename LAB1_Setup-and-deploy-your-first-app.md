@@ -17,7 +17,7 @@ We're going to start with just the basics and then build up our capabilities fro
 
 ## 1. Create your `BattleStax` repository
 
-*The very first thing we want to do is create a copy of the BattleStax repository into **YOUR** GitHub account. This is important because as part of this workshop you will deploy the BattleStax application to production and will need your own repository to do so. To do this we will fork the DataStax-Examples/battlestax repo.*
+*The very first thing we want to do is create a copy of the BattleStax repository into **YOUR** GitHub account. This is important because as part of this workshop you will deploy the BattleStax application to production and will need your own repository to do so. To do this we will make a copy the DataStax-Examples/battlestax repo using a template.*
 
 **✅ Step 1a. Launch the BattleStax repo into another tab**
 
