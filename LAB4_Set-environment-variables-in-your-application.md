@@ -46,6 +46,8 @@ When completed, your .env file should look something like this:
 ![Gitpod paste to env end result](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-paste-to-env-end-result.png?raw=true)
 
 ## 2. Explore the API with [HTTPie](https://httpie.io/) (OPTIONAL)
+#### HTTPie—aitch-tee-tee-pie—is a user-friendly command-line HTTP client for the API era. It comes with JSON support, syntax highlighting, persistent sessions, wget-like downloads, plugins, and more.
+
 Just to note, this section is completely optional, but we wanted to offer you a quick and easy way to test against the database credentials we just set before we get to the code section. Feel free to move on to the next section if you would like to.
 
 <details>
