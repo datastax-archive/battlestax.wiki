@@ -71,7 +71,7 @@ Honestly, there's not much to do here, but wait a couple minutes for your Astra 
 You will see your new database `Pending` in the Dashboard.
 ![my-pic](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/astra-dashboard-pending.png?raw=true)
 
-The status will change to `Active` when the database is ready, this will only take 2-3 minutes and will also receive an email when it is ready.
+The status will change to `Active` when the database is ready, this will only take 2-3 minutes and you will also receive an email when it is ready.
 
 ![my-pic](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/astra-dashboard-active.png?raw=true)
 
