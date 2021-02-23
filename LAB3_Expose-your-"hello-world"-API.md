@@ -100,7 +100,9 @@ To code during the workshop you can either use **your laptop** or the **Cloud-ba
 
 ---
 ### ✅ Step 1b: Check your git remote
-First things first. Let's ensure you are working out of the correct repository using `git remote -v`. 
+First things first. Let's ensure you are working out of the correct repository using `git remote -v`.
+
+_Ensure you are in the `battlestax` directory before running the following commands._
 
 #### 📘 Command to execute
 ```shell
@@ -163,6 +165,10 @@ npm run dev
 ```
 
 This will launch the UI and run the `helloWorld` function in the background.
+
+_GitPod users, you might notice a frowny face image like below. Don't worry! This is not an issue and we'll be previewing our helloWorld function here in just a moment._
+
+![insert](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-uh-oh.png)
 
 ### Choose **ONE** of the following (GitPod or Local):
 
