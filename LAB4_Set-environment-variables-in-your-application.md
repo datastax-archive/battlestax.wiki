@@ -9,6 +9,7 @@ In this step, we will:
 **We will cover:**
 
 1. [Create and paste variables into an env file](#1-create-and-paste-variables-into-an-env-file)
+2. [Explore the API with HTTPie](#2-explore-the-api-with-httpie-optional)
 
 ## 1. Create and paste variables into an env file
 
@@ -43,6 +44,33 @@ The `Document API` option should already be chosen by default. Notice the copy w
 When completed, your .env file should look something like this:
 
 ![Gitpod paste to env end result](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-paste-to-env-end-result.png?raw=true)
+
+## 2. Explore the API with [HTTPie](https://httpie.io/) (OPTIONAL)
+Just to note, this section is completely optional, but we wanted to offer you a quick and easy way to test against the database credentials we just set before we get to the code section. Feel free to move on to the next section if you would like to.
+
+<details>
+  <summary>
+    <strong>Test the database with HTTPie</strong>
+  </summary>
+
+### ✅ Step 2a: Install HTTPie (LOCAL)
+If you're using GitPod, we've already installed httpie for you, however, if you are running on a **local** IDE you'll need to install it.
+
+#### 📘 Command to execute
+```shell
+pip3 install httpie-astra
+```
+
+### ✅ Step 2b: Create a document
+
+### ✅ Step 2c: Retrieve the document you just created
+
+#### 📘 Command to execute
+```shell
+http --auth-type astra -a default: :/rest/v2/namespaces/battlestax/collections/games | jq ".data"
+```
+
+</details>
 
 #### Now you are set to run your application locally against your Astra database. We'll test all of that in an upcoming section. For now, let's move to the next section.
 
