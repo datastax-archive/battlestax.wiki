@@ -44,7 +44,9 @@ You should now have something like:
 ![Netlify save](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-vars-build-edit-save.png?raw=true)
 
 ## 3. Summary
-At this point, you have everything hooked up and ready to go. Your code's .env file, GitHub CI/CD actions, and now your Netlify integration. Now we are ready to start editing our application code to make things happen. From here on out as you make changes to master the whole pipeline will automatically kick in, test your app, and deploy if successful.
+At this point, you have everything hooked up and ready to go. Your code's .env file, GitHub CI/CD actions, and now your Netlify integration ALL talking to our Astra database. 
+
+Now we are ready to start editing our application code to make things happen. From here on out as you make changes to master the whole pipeline will automatically kick in, test your app, and deploy if successful.
 
 <p align="center">
 <a href="../../battlestax/wiki/LAB7_Implement-a-CRUD-Api-in-Astra">
