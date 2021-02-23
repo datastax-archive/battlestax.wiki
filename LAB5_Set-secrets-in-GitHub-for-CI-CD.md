@@ -10,7 +10,7 @@ In this step, we will:
 
 1. [Configure secrets in GitHub](#1-configure-secrets-in-github)
 2. [Verify your secrets](#2-verify-your-secrets)
-3. [How is this all working?](#3-how-is-this-all-working-)
+3. [How is this all working?](#3-how-is-this-all-working?-)
 
 ## 1. Configure secrets in GitHub
 
