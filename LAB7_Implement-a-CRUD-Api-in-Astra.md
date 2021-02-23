@@ -122,44 +122,27 @@ We are provided with test cases `test/insertGame.test.js` that will check for th
 
 We are going to use `faker.js`, a JavaScript library for generating mock data. This mock data is useful when building and testing our application. Hence, we should `require` the faker library.
 
-### There is no need to copy this code, it is already implemented for you
-
-```javascript
-const faker = require("faker");
-```
+![test faker](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-edit-insertGame-test-faker.png?raw=true)
 
 _TEST 1_: Our API should make the game document. We need to test to see if the `insertGame` function actually does that:
 
-```javascript
-const gameId = faker.helpers.replaceSymbols("????");
-
-it("should create a game document", async () => {
-  const response = await insertGame.handler({
-    path: "/functions/insertGame/" + gameId,
-    body: '{"user":"me"}',
-  });
-  expect(response.statusCode).toBe(200);
-}, 3000);
-```
+![test 1](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-edit-insertGame-test-1.png?raw=true)
 
 We use a simple async function to do this. `faker.helpers.replaceSymbols("????")` will create a sample game id for the path, and some user data in the
 body. As successful test run will return a `200`.
 
-### There is no need to copy this code, it is already implemented for you
-
 _TEST 2_ : Our function must not be able to create a game document with a valid game id
-```javascript
-it("shouldn't create a game document without a game id", async () => {
-  const response = await insertGame.handler({ path: "insertGame" });
-  expect(response.statusCode).toBe(400);
-});
-```
+
+![test 2](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-edit-insertGame-test-2.png?raw=true)
+
 We ensure that our function cannot go ahead and create a game, unless it has been provided with a valid game id.
 
 ### ✅ Step 4a: Remove `.skip` from tests
-Some of you may have noticed `.skip` in both of the insertGame.test.js examples. If we are going to run these tests we obviously don't want to skip them. Remove `.skip` from both examples in order to ensure our insertGame tests run.
+Some of you may have noticed `.skip` in both of the insertGame.test.js tests. If we are going to run these tests we obviously don't want to skip them. Remove `.skip` from both examples in order to ensure our insertGame tests run.
 
 ![test functions skip](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-edit-insertGame-test.png?raw=true)
+
+### ✅ Step 4b: Don't forget to save your changes
 
 Once complete your tests should look like this.
 
@@ -167,7 +150,7 @@ Once complete your tests should look like this.
 
 _You might be curious why we added `.skip` in the first place. Per regular TDD development processes we start with tests, then create code based off of those tests. We already had the test cases implemented for you. The code wasn't ready until you just completed it a moment ago so now we are ready to move forward and run our tests._
 
-### ✅ Step 4b: Execute tests
+### ✅ Step 4c: Execute tests
 Now let's run our tests to see if our function works.
 
 📘 **Command to execute**
