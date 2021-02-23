@@ -8,10 +8,10 @@ In this step, we will:
 
 **We will cover:**
 
-1. [Create and paste variables into an env file](#1-create-and-paste-variables-into-an-env-file)
+1. [Creating the .env file](#1-creating-the-env-file)
 2. [Explore the API with HTTPie](#2-explore-the-api-with-httpie-optional)
 
-## 1. Create and paste variables into an env file
+## 1. Creating the .env file
 
 In the ["hello world"](LAB2_Expose-your-%22hello-world%22-API) section, we pushed a simple helloWorld "test" function to get a feel for how things work. Now, we are going to start working with the "real" code to get our game working. To do this, we need to set a group of environment  variables referring to the database we just created with **DataStax Astra**, not only in our code, but across **GitHub** and **Netlify** as well.
 
