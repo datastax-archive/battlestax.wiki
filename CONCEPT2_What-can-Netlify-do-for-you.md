@@ -29,7 +29,7 @@ To know more about the **sites**, here is the [documentation](https://docs.netli
 
 ![.](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-pageview1.png)
 
-- **⚙️ [Domains & HTTP](https://docs.netlify.com/domains-https/netlify-dns/)** - Register a new domain in the Netlify UI, or use a domain you already own, to assign a custom domain to your site. Either way, you can have Netlify handle DNS management for you. We provide free automatic HTTPS on all sites.
+- **⚙️ [Domains & HTTP](https://docs.netlify.com/domains-https/netlify-dns/)** - Register a new domain in the Netlify UI, or use a domain you already own, to assign a custom domain to your site. Either way, you can have Netlify handle DNS management for you. They provide free automatic HTTPS on all sites.
 
 - **⚙️ [Forms](https://docs.netlify.com/forms/setup/)** - You can use Netlify Forms without adding API calls or extra JavaScript on your site, configure extra spam prevention beyond our automatic spam filtering, and receive notifications about new submissions.
 
