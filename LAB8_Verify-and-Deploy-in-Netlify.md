@@ -15,6 +15,7 @@ In this step, we will:
 Now it's time to merge ALL of the changes from the last 3 sections back to master.  This will kick off an automated deploy to Netlify and get our changes ready for production.
 
 ### ✅ Step 1a: Merge our changes
+✔️  Ensure you are in the `battlestax` directory before running the following commands.
 
 📘 **Commands to execute**
 
@@ -29,7 +30,11 @@ git push
 ```
 
 ### ✅ Step 1b: Create a PR in GitHub to kick off CI/CD pipeline and Deploy Preview in Netlify
-✔️  Once you've completed the **`push`** command above go back to **YOUR** battlestax repository in **Github** and create a Pull Request to merge the changes into master. Use the same exact process we used in LAB2 to do this. 
+✔️  Don't forget we are still working out of the `myBranch` branch
+
+✔️  Once you've completed the **`push`** command above go back to **YOUR** battlestax repository in **Github** and create a Pull Request to merge the changes into master. Use the same exact process we used in LAB2 to do this.
+
+✔️  Ensure to let all of your functional and units tests complete before you merge.
 
 _If you need a refresher go [HERE](LAB2_Expose-your-%22hello-world%22-API#-step-3b-create-a-github-pull-request-for-your-helloworld-changes) and then come back here to finish your deployment._
 
@@ -39,12 +44,15 @@ _If you need a refresher go [HERE](LAB2_Expose-your-%22hello-world%22-API#-step-
 
 ![Netlify final deploy](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-final-deploy.png?raw=true)
 
-
 ✔️  Once clicked you should see a display like the following:
 
 ![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-createsite-8.png?raw=true)
 
-If you start new games it will create a new record in the database. If you want to validate this behavior click on `START NEW GAME`.
+If you start new games it will create a new record in the database. If you want to validate this behavior click on **`START NEW GAME`**.
+
+✔️  Once you click the **`START NEW GAME`** button you should see a display like the following:
+
+![Netlify Setup Example 2](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-createsite-8-2.png?raw=true)
 
 ✔️  Open Astra UI, show the `CQL Console` and execute the following command (here *battlestax* is your keyspace and *games* your collection name - if you chose another names adapt the query accordingly).
 
@@ -56,7 +64,7 @@ SELECT key, text_value FROM battlestax.games;
 
 You should have a result that looks like the following image. If you see the game you just created in this list you know your application is properly hooked up to your database via the document API.
 
-![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-createsite-9.png?raw=true)
+![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-createsite-10.png?raw=true)
 
 ### [🔝](#)
 
