@@ -80,7 +80,9 @@ _These variables should look really familiar. They are the same exact environmen
 ### [🔝](#)
 
 ## 3. Hook it all together
-Finally, we are going to try to take all our configuration infomation stored in `gamesCollection` and provision a new game from it. If it works, we get back a HTTP status code of `200`. If it fails, we will get back a `500`. This should satisify both test 1 and test 2.
+Finally, we are going to try to take all our configuration information stored in `gamesCollection` and provision a new game from it. If it works, we get back a HTTP status code of `200`. If it fails, we will get back a `500`. 
+
+_This should satisfy both test 1 and test 2 defined in the next section._
 
 ### ✅ Step 3a: Edit `function/insertGame.js` in your IDE
 
