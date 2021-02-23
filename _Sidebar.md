@@ -57,5 +57,6 @@
 1. [Merge back to master](LAB8_Verify-and-Deploy-in-Netlify#1-merge-back-to-master)
 2. [Verify your deployment in Netlify](LAB8_Verify-and-Deploy-in-Netlify#2-verify-your-deployment-in-netlify)
 3. [Feel the enormity of your accomplishment](LAB8_Verify-and-Deploy-in-Netlify#3-feel-the-enormity-of-your-accomplishment)
+4. [Super secret full game option](LAB8_Verify-and-Deploy-in-Netlify#4-super-secret-full-game-option)
 
 📚 **[XII - Resources](Resources)**
