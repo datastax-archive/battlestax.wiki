@@ -36,6 +36,7 @@
 
 🛠️ **[VII - Set environment variables in your application](LAB4_Set-environment-variables-in-your-application)**
 1. [Create and paste variables into an env file](LAB4_Set-environment-variables-in-your-application#1-create-and-paste-variables-into-an-env-file)
+2. [Explore the API with HTTPie](LAB4_Set-environment-variables-in-your-application#2-explore-the-api-with-httpie-optional)
 
 🛠️ **[VIII - Set secrets in GitHub for CI/CD](LAB5_Set-secrets-in-GitHub-for-CI-CD)**
 1. [Configure secrets in GitHub](LAB5_Set-secrets-in-GitHub-for-CI-CD#1-configure-secrets-in-github)
