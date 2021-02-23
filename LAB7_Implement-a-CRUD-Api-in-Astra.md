@@ -138,7 +138,7 @@ _TEST 2_ : Our function must not be able to create a game document with a valid 
 We ensure that our function cannot go ahead and create a game, unless it has been provided with a valid game id.
 
 ### ✅ Step 4a: Remove `.skip` from tests
-Some of you may have noticed `.skip` in both of the insertGame.test.js tests. If we are going to run these tests we obviously don't want to skip them. Remove `.skip` from both examples in order to ensure our insertGame tests run.
+Some of you may have noticed `.skip` in both of the `insertGame.test.js` tests. If we are going to run these tests we obviously don't want to skip them. Remove `.skip` from both examples in order to ensure our insertGame tests run.
 
 ![test functions skip](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/gitpod-edit-insertGame-test.png?raw=true)
 
