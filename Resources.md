@@ -37,9 +37,9 @@ Congratulations, you made it to the end. We have plenty of resources for you to 
 
 ## 🧑🏻‍🤝‍🧑🏽 Let's get in touch
 
-| ![B](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/crew/chris.png) | ![B](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/crew/david.png) | ![B](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/crew/rebecca.png) | ![B](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/crew/cedrick.png)|
-|--- | --- | --- | --- |
-| Chris Whilhite <br>[@kidrecursive](https://github.com/kidrecursive) | David Gilardi <br>[@SonicDMG](https://github.com/SonicDMG)| Rebecca Millis <br>[@beccam](https://github.com/beccam) | Cedrick Lunven<br>[@clun](https://github.com/clun)|
+| ![B](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/crew/chris.png) | ![B](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/crew/david.png) | ![B](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/crew/rebecca.png) | ![B](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/crew/cedrick.png)| ![B](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/crew/kirsten.png)|
+|--- | --- | --- | --- | --- |
+| Chris Whilhite <br>[@kidrecursive](https://github.com/kidrecursive) | David Gilardi <br>[@SonicDMG](https://github.com/SonicDMG)| Rebecca Millis <br>[@beccam](https://github.com/beccam) | Cedrick Lunven<br>[@clun](https://github.com/clun)| Kirsten Hunter<br>[@synedra](https://github.com/synedra)|
 
 
 ---
