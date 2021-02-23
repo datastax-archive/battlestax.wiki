@@ -51,6 +51,8 @@ This should look something like:
 
 ![Netlify Setup Example](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/setup-github-verify-secrets.png?raw=true)
 
+#### _You should see 6 secrets once complete._
+
 ## 3. How is this all working
 
 It's easy to gloss over setting a set of GitHub secrets, and voila, a full CI/CD pipeline is just magically implemented, but what's actually going on here? While we might not be making any changes to our workflows, it's worth taking a look at the `tests.yml` file in `.github/workflows` within your battlestax project. 
