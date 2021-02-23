@@ -24,7 +24,7 @@ We already introduced you the features to Build, Package, deploy and  host befor
 
 You have already seen a first feature of Netlify by creating and deploying a site. This part is called [The workflow](https://www.netlify.com/products/workflow/).
 
-To know more about the **sites**, here is the [documentation](https://docs.netlify.com/site-deploys/overview/#deploy-summary).
+To know more about the sites, here is the [documentation](https://docs.netlify.com/site-deploys/overview/#deploy-summary).
 - **⚙️ [Monitor sites](https://docs.netlify.com/monitor-sites/analytics/#get-started)** – Learn how Netlify Analytics lets you monitor trends in site activity. Monitor builds to understand the role individual sites play in your team's builds usage. Explore what kinds of logs and notifications are available for your sites.
 
 ![.](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/netlify-pageview1.png)
