@@ -35,7 +35,7 @@
 3. [Want to know More](CONCEPT3_What-are-DataStax-Astra-and-Stargate#3-want-to-know-more-)
 
 🛠️ **[VII - Set environment variables in your application](LAB4_Set-environment-variables-in-your-application)**
-1. [Create and paste variables into an env file](LAB4_Set-environment-variables-in-your-application#1-create-and-paste-variables-into-an-env-file)
+1. [Creating the .env file](LAB4_Set-environment-variables-in-your-application#1-creating-the-env-file)
 2. [Explore the API with HTTPie](LAB4_Set-environment-variables-in-your-application#2-explore-the-api-with-httpie-optional)
 
 🛠️ **[VIII - Set secrets in GitHub for CI/CD](LAB5_Set-secrets-in-GitHub-for-CI-CD)**
