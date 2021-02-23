@@ -91,6 +91,12 @@ If you got to this point you have now...
 
 ### And don't forget to check out our extra resources using the button below.
 
+<p align="center">
+<a href="../../battlestax/wiki/Resources">
+ <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+Resources&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+</a>
+</p>
+
 ## 4. Super secret full game option
 Wait! I thought you said we were done!? Well, you are, but if you want to take things one step further click the drop down below.
 
@@ -123,9 +129,3 @@ Once completed this will cause an automatic production deployment from master. A
 
 Have fun :)
 </details>
-
-<p align="center">
-<a href="../../battlestax/wiki/Resources">
- <img src="https://dabuttonfactory.com/button.png?t=NEXT+-+Move+to+Resources&f=Roboto-Bold&ts=26&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
-</a>
-</p>
