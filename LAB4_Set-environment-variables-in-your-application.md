@@ -64,12 +64,37 @@ pip3 install httpie-astra
 ```
 
 ### ✅ Step 2b: Create a document
+First, pick a 4 letter code for your game. This can be anything - the name of your cat, letters from your state, whatever you like. This will be the unique ID for this game in the system.
 
-### ✅ Step 2c: Retrieve the document you just created
-
+✔ For my example, I'll use ABCD.
 #### 📘 Command to execute
 ```shell
-http --auth-type astra -a default: :/rest/v2/namespaces/battlestax/collections/games | jq ".data"
+http --auth-type astra -a default: PUT :/rest/v2/namespaces/battlestax/collections/games/ABCD user=me --json
+```
+
+✔ If you want to see more information about this interaction, you can use -vvv to show more verbose output. If you're running it a second time you will need to change the code.
+#### 📘 Command to execute
+```shell
+http --auth-type astra -a default: PUT :/rest/v2/namespaces/battlestax/collections/games/EFGH user=me --json -vvv
+```
+
+### ✅ Step 2c: Retrieve the document you just created
+✔ You can retrieve your specific document from the collection with:
+#### 📘 Command to execute
+```shell
+http --auth-type astra -a default: :/rest/v2/namespaces/battlestax/collections/games/ABCD
+```
+
+✔ If you want to simply pull the most recently created game, leave off your code:
+#### 📘 Command to execute
+```shell
+http --auth-type astra -a default: :/rest/v2/namespaces/battlestax/collections/games
+```
+
+✔ To see more documents in the database, set a page-size to tell it how many you want:
+#### 📘 Command to execute
+```shell
+http --auth-type astra -a default: :/rest/v2/namespaces/battlestax/collections/games page-size==10
 ```
 
 </details>
