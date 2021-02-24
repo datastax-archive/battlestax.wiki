@@ -37,7 +37,7 @@ git push
 
 #### ✔️  Ensure to let all of your functional and units tests complete before you merge.
 
-_If you need a refresher go [HERE](LAB2_Expose-your-%22hello-world%22-API#-step-3b-create-a-github-pull-request-for-your-helloworld-changes) and then come back here to finish your deployment._
+_If you need a refresher go [HERE](/LAB3_Expose-your-"hello-world"-API#-step-3b-create-a-github-pull-request-for-your-helloworld-changes) and then come back here to finish your deployment._
 
 ## 2. Verify your deployment in Netlify
 
