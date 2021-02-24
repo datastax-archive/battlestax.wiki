@@ -37,7 +37,7 @@ The `Document API` option should already be chosen by default. Notice the copy w
 
 #### 📘 Command to execute
 ```shell
-/workspace/battlestax/env.sh
+bash env.sh
 ```
 
 ### ✅ Step 1d: Follow the prompts to paste your copied variables and enter your password.
