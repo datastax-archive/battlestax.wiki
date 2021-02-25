@@ -112,6 +112,59 @@ For a **FULL** code solution to this section **`right-click`** the image below a
 
 [![Code solution](https://github.com/DataStax-Examples/battlestax/blob/master/tutorial/step-1-code-solution.png?raw=true)](https://github.com/DataStax-Academy/battlestax/blob/0443dc38b0b31cc4b82d54f0624e822cd1a00398/functions/insertGame.js)
 
+```javascript
+const { createClient } = require("@astrajs/collections");
+
+exports.handler = async (event, context) => {
+  // Step 1: let's return a 400 if we don't recieve a valid game id
+  let gameId;
+  let gamePayload;
+  try {
+    // let's set the game id
+    gameId = event.path.split("insertGame/")[1];
+    // let's parse the incoming payload
+    gamePayload = JSON.parse(event.body);
+  } catch (e) {
+    // let's return a 400 if we can't parse the game id or body
+    return {
+      statusCode: 400,
+      body: JSON.stringify({ message: "must provide a valid game ID" }),
+    };
+  }
+
+  // Step 1: let's connect to Astra
+  const astraClient = await createClient({
+    // let's set our Astra connection configuration
+    astraDatabaseId: process.env.ASTRA_DB_ID,
+    astraDatabaseRegion: process.env.ASTRA_DB_REGION,
+    username: process.env.ASTRA_DB_USERNAME,
+    password: process.env.ASTRA_DB_PASSWORD,
+  });
+
+  const gamesCollection = astraClient
+    .namespace(process.env.ASTRA_DB_KEYSPACE)
+    .collection(process.env.GAMES_COLLECTION);
+
+  // Step 1: let's provision a new game
+  try {
+    // let's create a new game with the gamesCollection
+    const res = await gamesCollection.create(gameId, gamePayload);
+    // let's return a 200 with the resoponse from astra
+    return {
+      statusCode: 200,
+      body: JSON.stringify(res),
+    };
+  } catch (e) {
+    console.error(e);
+    // let's return a 500 on error
+    return {
+      statusCode: 500,
+      body: JSON.stringify(e),
+    };
+  }
+};
+```
+
 ## 4. Running TDD tests
 
 The way we approach testing is by asking the question "What does our endpoint need to do?". We want our serverlesss function to provision a new game on Astra -- and we need provide the API with a random game code so this can work. Our endpoint needs to:
